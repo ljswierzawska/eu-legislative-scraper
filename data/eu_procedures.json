@@ -189443,7 +189443,7 @@
     ]
   },
   {
-    "content_hash": "609c287bd39413b6cb9edc54e7c5dda6",
+    "content_hash": "edaaa9254feb683c8aa63520051a96ca",
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2023/0311(COD)",
     "reference": "2023/0311(COD)",
     "title": "Establishing the European Disability Card and the European Parking Card for persons with disabilities",
@@ -189456,7 +189456,7 @@
       "Procedure type": "COD - Ordinary legislative procedure (ex-codecision procedure)",
       "Procedure subtype": "Legislation",
       "Legislative instrument": "Directive",
-      "Legal basis": "Rules of Procedure EP 57_o Treaty on the Functioning of the European Union TFEU 053-p1 Treaty on the Functioning of the European Union TFEU 021-p2",
+      "Legal basis": "Rules of Procedure EP 57_o Treaty on the Functioning of the European Union TFEU 021-p2 Treaty on the Functioning of the European Union TFEU 053-p1",
       "Other legal basis": "Rules of Procedure EP 165",
       "Mandatory consultation of other institutions": {
         "text": "European Economic and Social Committee European Committee of the Regions",
@@ -200694,7 +200694,7 @@
     ]
   },
   {
-    "content_hash": "71dfbb296ae3a120bd52d2ca48ab2e4e",
+    "content_hash": "ef0c461b81d1d0bbf995b464ed5c0102",
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2023/0439(COD)",
     "reference": "2023/0439(COD)",
     "title": "Combating illegal immigration: minimum rules to prevent and counter the facilitation of unauthorised entry, transit and stay in the Union",
@@ -200829,9 +200829,21 @@
         "Event": "Resumption of business from the previous parliamentary term",
         "Reference": "",
         "Summary": ""
+      },
+      {
+        "Date": "07/12/2026",
+        "Event": "Vote in committee, 1st reading",
+        "Reference": "",
+        "Summary": ""
+      },
+      {
+        "Date": "07/12/2026",
+        "Event": "Committee decision to open interinstitutional negotiations with report adopted in committee",
+        "Reference": "",
+        "Summary": ""
       }
     ],
-    "last_action": "13/11/2024 - Resumption of business from the previous parliamentary term",
+    "last_action": "07/12/2026 - Committee decision to open interinstitutional negotiations with report adopted in committee",
     "documents": [
       {
         "institution": "European Parliament",
@@ -200975,7 +200987,7 @@
     ],
     "additional_information": [
       {
-        "Source": "EP Research Service",
+        "Source": "European Parliament",
         "Document": "Briefing",
         "Document_links": [
           "https://www.europarl.europa.eu/thinktank/en/document/EPRS_BRI(2024)760365"
@@ -207375,7 +207387,7 @@
     ]
   },
   {
-    "content_hash": "ea50c3b894321a094ee78c6b71d66bbb",
+    "content_hash": "778540c216866d27534e1efe9541492f",
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2024/0035(COD)",
     "reference": "2024/0035(COD)",
     "title": "Combating the sexual abuse and sexual exploitation of children and child sexual abuse material. Recast",
@@ -207391,7 +207403,7 @@
       "Procedure type": "COD - Ordinary legislative procedure (ex-codecision procedure)",
       "Procedure subtype": "Recast",
       "Legislative instrument": "Directive",
-      "Legal basis": "Rules of Procedure EP 57_o Rules of Procedure EP 113 Treaty on the Functioning of the European Union TFEU 083-p1-a1 Treaty on the Functioning of the European Union TFEU 082-p2",
+      "Legal basis": "Rules of Procedure EP 57_o Rules of Procedure EP 113 Treaty on the Functioning of the European Union TFEU 082-p2 Treaty on the Functioning of the European Union TFEU 083-p1-a1",
       "Other legal basis": "Rules of Procedure EP 165",
       "Stage reached in procedure": "Awaiting Parliament's position in 1st reading",
       "Committee dossier": "LIBE/10/00339"
@@ -230035,7 +230047,7 @@
     ]
   },
   {
-    "content_hash": "357e09856648342b700f532adfceaf29",
+    "content_hash": "5d3b8bab980e463aebf1d7b67c75a05b",
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0222(COD)",
     "reference": "2025/0222(COD)",
     "title": "Erasmus+ programme 2028\u20132034",
@@ -230056,7 +230068,7 @@
           "/oeil/en/procedure-file?reference=2018/0230(COD)"
         ]
       },
-      "Legal basis": "Rules of Procedure EP 58 Treaty on the Functioning of the European Union TFEU 165-p4 Treaty on the Functioning of the European Union TFEU 166-p4 Treaty on the Functioning of the European Union TFEU 214-p5",
+      "Legal basis": "Rules of Procedure EP 58 Treaty on the Functioning of the European Union TFEU 166-p4 Treaty on the Functioning of the European Union TFEU 165-p4 Treaty on the Functioning of the European Union TFEU 214-p5",
       "Other legal basis": "Rules of Procedure EP 165",
       "Mandatory consultation of other institutions": {
         "text": "European Economic and Social Committee European Committee of the Regions",
@@ -232777,7 +232789,7 @@
     ]
   },
   {
-    "content_hash": "1c4deba751376cdf8a441c237230d485",
+    "content_hash": "db019f2667aa9e6a7c0a62ed43ec5401",
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0238(COD)",
     "reference": "2025/0238(COD)",
     "title": "European Fund for Regional Development and Cohesion Fund 2028\u20132034",
@@ -232791,7 +232803,7 @@
       "Procedure type": "COD - Ordinary legislative procedure (ex-codecision procedure)",
       "Procedure subtype": "Legislation",
       "Legislative instrument": "Regulation",
-      "Legal basis": "Rules of Procedure EP 58 Treaty on the Functioning of the European Union TFEU 349-p1sub1-as1 Treaty on the Functioning of the European Union TFEU 178-p1 Treaty on the Functioning of the European Union TFEU 177-p1 Treaty on the Functioning of the European Union TFEU 177-p2",
+      "Legal basis": "Rules of Procedure EP 58 Treaty on the Functioning of the European Union TFEU 349-p1sub1-as1 Treaty on the Functioning of the European Union TFEU 178-p1 Treaty on the Functioning of the European Union TFEU 177-p2 Treaty on the Functioning of the European Union TFEU 177-p1",
       "Mandatory consultation of other institutions": {
         "text": "European Economic and Social Committee European Committee of the Regions",
         "links": [
@@ -235096,7 +235108,7 @@
     ]
   },
   {
-    "content_hash": "7e9762c68b151c3d2806df2dbbdad94c",
+    "content_hash": "fa0fff10e617e810d70a7c2c4cbb2897",
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0255(COD)",
     "reference": "2025/0255(COD)",
     "title": "Justice programme 2028-2034",
@@ -235116,7 +235128,7 @@
           "/oeil/en/procedure-file?reference=2018/0208(COD)"
         ]
       },
-      "Legal basis": "Rules of Procedure EP 58 Treaty on the Functioning of the European Union TFEU 081-p2 Treaty on the Functioning of the European Union TFEU 081-p1 Treaty on the Functioning of the European Union TFEU 082-p1",
+      "Legal basis": "Rules of Procedure EP 58 Treaty on the Functioning of the European Union TFEU 082-p1 Treaty on the Functioning of the European Union TFEU 081-p2 Treaty on the Functioning of the European Union TFEU 081-p1",
       "Stage reached in procedure": "Awaiting Parliament's position in 1st reading",
       "Committee dossier": "CJ03/10/03804"
     },
@@ -235148,15 +235160,15 @@
           },
           {
             "Joint committee responsible": "",
-            "Rapporteur": "Shadow rapporteur RADEV Emil (EPP) WAWRYKIEWICZ Micha\u0142 (EPP) BARLEY Katarina (S&D) \u015aMISZEK Krzysztof (S&D) PIERA Pascale (PfE) KANKO Assita (ECR) BOCHE\u0143SKI Tobiasz (ECR) \u017dALIMAS Dainius (Renew) MINCHEV Nikola (Renew) STRIK Tineke (Greens/EFA) ASENS LLODR\u00c0 Jaume (Greens/EFA) FURORE Mario (The Left) ANTOCI Giuseppe (The Left) SYPNIEWSKI Marcin (ESN)",
+            "Rapporteur": "Shadow rapporteur WAWRYKIEWICZ Micha\u0142 (EPP) RADEV Emil (EPP) BARLEY Katarina (S&D) \u015aMISZEK Krzysztof (S&D) PIERA Pascale (PfE) BOCHE\u0143SKI Tobiasz (ECR) KANKO Assita (ECR) \u017dALIMAS Dainius (Renew) MINCHEV Nikola (Renew) STRIK Tineke (Greens/EFA) ASENS LLODR\u00c0 Jaume (Greens/EFA) FURORE Mario (The Left) ANTOCI Giuseppe (The Left) SYPNIEWSKI Marcin (ESN)",
             "Rapporteur_links": [
-              "https://www.europarl.europa.eu/meps/en/124850",
               "https://www.europarl.europa.eu/meps/en/257045",
+              "https://www.europarl.europa.eu/meps/en/124850",
               "https://www.europarl.europa.eu/meps/en/197433",
               "https://www.europarl.europa.eu/meps/en/257085",
               "https://www.europarl.europa.eu/meps/en/256877",
-              "https://www.europarl.europa.eu/meps/en/197469",
               "https://www.europarl.europa.eu/meps/en/257073",
+              "https://www.europarl.europa.eu/meps/en/197469",
               "https://www.europarl.europa.eu/meps/en/256807",
               "https://www.europarl.europa.eu/meps/en/257259",
               "https://www.europarl.europa.eu/meps/en/197772",
@@ -236907,11 +236919,11 @@
     ]
   },
   {
-    "content_hash": "adb53229ae0434f23fa68ae0307fddcc",
+    "content_hash": "247e2fd2f3a3fed724d9e56032c06c0c",
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0311(COD)",
     "reference": "2025/0311(COD)",
     "title": "Alignment with the EU economic governance framework and further simplification of that framework",
-    "status": "Procedure completed, awaiting publication in Official Journal",
+    "status": "Procedure completed",
     "subjects": [
       "5.10.01 Convergence of economic policies,  public deficit, interest rates"
     ],
@@ -236927,7 +236939,7 @@
           "http://ecb.europa.eu"
         ]
       },
-      "Stage reached in procedure": "Procedure completed, awaiting publication in Official Journal",
+      "Stage reached in procedure": "Procedure completed",
       "Committee dossier": "ECON/10/04139"
     },
     "key_players": [
@@ -237078,9 +237090,15 @@
         "Event": "Final act signed",
         "Reference": "",
         "Summary": ""
+      },
+      {
+        "Date": "08/12/2026",
+        "Event": "Final act published in Official Journal",
+        "Reference": "",
+        "Summary": ""
       }
     ],
-    "last_action": "25/11/2026 - Final act signed",
+    "last_action": "08/12/2026 - Final act published in Official Journal",
     "documents": [
       {
         "institution": "European Parliament",
@@ -237227,11 +237245,11 @@
     ]
   },
   {
-    "content_hash": "647921a61a8d080ff8baa120b0ee5874",
+    "content_hash": "642fbbb62402dca3b849abab7e494834",
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0312(COD)",
     "reference": "2025/0312(COD)",
     "title": "Economic and budgetary surveillance of Member States in the euro area experiencing or threatened with serious difficulties with respect to their financial stability",
-    "status": "Procedure completed, awaiting publication in Official Journal",
+    "status": "Procedure completed",
     "subjects": [
       "4.70.01 Structural funds, investment funds in general, programmes"
     ],
@@ -237247,7 +237265,7 @@
           "http://ecb.europa.eu"
         ]
       },
-      "Stage reached in procedure": "Procedure completed, awaiting publication in Official Journal",
+      "Stage reached in procedure": "Procedure completed",
       "Committee dossier": "ECON/10/04134"
     },
     "key_players": [
@@ -237398,9 +237416,15 @@
         "Event": "Final act signed",
         "Reference": "",
         "Summary": ""
+      },
+      {
+        "Date": "08/12/2026",
+        "Event": "Final act published in Official Journal",
+        "Reference": "",
+        "Summary": ""
       }
     ],
-    "last_action": "25/11/2026 - Final act signed",
+    "last_action": "08/12/2026 - Final act published in Official Journal",
     "documents": [
       {
         "institution": "European Parliament",
@@ -241336,7 +241360,7 @@
     ]
   },
   {
-    "content_hash": "2eac8b31d24cfa028f82bbb4a7510a67",
+    "content_hash": "87c6cca4e98879a3339cb704ac2e6f55",
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0381(COD)",
     "reference": "2025/0381(COD)",
     "title": "Banks and financial markets: settlement finality in payment and securities settlement systems",
@@ -241359,6 +241383,7 @@
         ]
       },
       "Legal basis": "Rules of Procedure EP 58 Treaty on the Functioning of the European Union TFEU 114",
+      "Other legal basis": "Rules of Procedure EP 165",
       "Mandatory consultation of other institutions": {
         "text": "European Economic and Social Committee",
         "links": [
@@ -241385,13 +241410,13 @@
           },
           {
             "Committee responsible": "",
-            "Rapporteur": "Shadow rapporteur FERBER Markus (EPP) HEIN\u00c4LUOMA Eero (S&D) KNOT Jaroslav (PfE) KELLEHER Billy (Renew) PETER-HANSEN Kira Marie (Greens/EFA) PEDULLA' Gaetano (The Left)",
+            "Rapporteur": "Shadow rapporteur FERBER Markus (EPP) HEIN\u00c4LUOMA Eero (S&D) KNOT Jaroslav (PfE) KELLEHER Billy (Renew) BOESELAGER Damian (Greens/EFA) PEDULLA' Gaetano (The Left)",
             "Rapporteur_links": [
               "https://www.europarl.europa.eu/meps/en/1917",
               "https://www.europarl.europa.eu/meps/en/197800",
               "https://www.europarl.europa.eu/meps/en/10002779",
               "https://www.europarl.europa.eu/meps/en/197818",
-              "https://www.europarl.europa.eu/meps/en/197573",
+              "https://www.europarl.europa.eu/meps/en/197439",
               "https://www.europarl.europa.eu/meps/en/257126"
             ],
             "Appointed": ""
@@ -241438,9 +241463,21 @@
         "Event": "Committee referral announced in Parliament, 1st reading",
         "Reference": "",
         "Summary": ""
+      },
+      {
+        "Date": "07/12/2026",
+        "Event": "Vote in committee, 1st reading",
+        "Reference": "",
+        "Summary": ""
+      },
+      {
+        "Date": "07/12/2026",
+        "Event": "Committee decision to open interinstitutional negotiations with report adopted in committee",
+        "Reference": "",
+        "Summary": ""
       }
     ],
-    "last_action": "12/02/2026 - Committee referral announced in Parliament, 1st reading",
+    "last_action": "07/12/2026 - Committee decision to open interinstitutional negotiations with report adopted in committee",
     "documents": [
       {
         "institution": "European Parliament",
@@ -241530,7 +241567,7 @@
     ],
     "additional_information": [
       {
-        "Source": "EP Research Service",
+        "Source": "European Parliament",
         "Document": "Briefing",
         "Document_links": [
           "https://www.europarl.europa.eu/thinktank/en/document/EPRS_BRI(2026)785671"
@@ -241548,7 +241585,7 @@
     ]
   },
   {
-    "content_hash": "75d1b16e0a4bda1f92ca127069e014ce",
+    "content_hash": "1dce1864ca1364303670095bbd15e2b8",
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0382(COD)",
     "reference": "2025/0382(COD)",
     "title": "Amending certain Directives as regards the further development of capital market integration and supervision within the Union",
@@ -241650,9 +241687,21 @@
         "Event": "Committee referral announced in Parliament, 1st reading",
         "Reference": "",
         "Summary": ""
+      },
+      {
+        "Date": "07/12/2026",
+        "Event": "Vote in committee, 1st reading",
+        "Reference": "",
+        "Summary": ""
+      },
+      {
+        "Date": "07/12/2026",
+        "Event": "Committee decision to open interinstitutional negotiations with report adopted in committee",
+        "Reference": "",
+        "Summary": ""
       }
     ],
-    "last_action": "19/01/2026 - Committee referral announced in Parliament, 1st reading",
+    "last_action": "07/12/2026 - Committee decision to open interinstitutional negotiations with report adopted in committee",
     "documents": [
       {
         "institution": "European Parliament",
@@ -241800,10 +241849,10 @@
     ]
   },
   {
-    "content_hash": "8046f713e046e9a3d6341ed60108b0c3",
+    "content_hash": "e7d835f9e44965771343086a9526bfaf",
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0383(COD)",
     "reference": "2025/0383(COD)",
-    "title": "Amending certain Regulations as regards\u00a0the further development of capital market integration and supervision within the Union",
+    "title": "Amending certain Regulations as regards the further development of capital market integration and supervision within the Union",
     "status": "Awaiting committee decision",
     "subjects": [
       "2.50.03 Securities and financial markets, stock exchange, CIUTS, investments",
@@ -241860,13 +241909,13 @@
           },
           {
             "Committee responsible": "",
-            "Rapporteur": "Shadow rapporteur HEIN\u00c4LUOMA Eero (S&D) KNOT Jaroslav (PfE) VAN OVERTVELDT Johan (ECR) KELLEHER Billy (Renew) PETER-HANSEN Kira Marie (Greens/EFA) PEDULLA' Gaetano (The Left)",
+            "Rapporteur": "Shadow rapporteur HEIN\u00c4LUOMA Eero (S&D) KNOT Jaroslav (PfE) VAN OVERTVELDT Johan (ECR) KELLEHER Billy (Renew) BOESELAGER Damian (Greens/EFA) PEDULLA' Gaetano (The Left)",
             "Rapporteur_links": [
               "https://www.europarl.europa.eu/meps/en/197800",
               "https://www.europarl.europa.eu/meps/en/10002779",
               "https://www.europarl.europa.eu/meps/en/125106",
               "https://www.europarl.europa.eu/meps/en/197818",
-              "https://www.europarl.europa.eu/meps/en/197573",
+              "https://www.europarl.europa.eu/meps/en/197439",
               "https://www.europarl.europa.eu/meps/en/257126"
             ],
             "Appointed": ""
@@ -241913,9 +241962,21 @@
         "Event": "Committee referral announced in Parliament, 1st reading",
         "Reference": "",
         "Summary": ""
+      },
+      {
+        "Date": "07/12/2026",
+        "Event": "Vote in committee, 1st reading",
+        "Reference": "",
+        "Summary": ""
+      },
+      {
+        "Date": "07/12/2026",
+        "Event": "Committee decision to open interinstitutional negotiations with report adopted in committee",
+        "Reference": "",
+        "Summary": ""
       }
     ],
-    "last_action": "27/01/2026 - Committee referral announced in Parliament, 1st reading",
+    "last_action": "07/12/2026 - Committee decision to open interinstitutional negotiations with report adopted in committee",
     "documents": [
       {
         "institution": "European Parliament",
@@ -241928,6 +241989,66 @@
               "https://www.europarl.europa.eu/doceo/document/ECON-PR-789866_EN.html"
             ],
             "Date": "11/06/2026",
+            "Summary": ""
+          },
+          {
+            "Document type": "Amendments tabled in committee",
+            "Committee": "",
+            "Reference": "PE791.103",
+            "Reference_links": [
+              "https://www.europarl.europa.eu/doceo/document/ECON-AM-791103_EN.html"
+            ],
+            "Date": "31/07/2026",
+            "Summary": ""
+          },
+          {
+            "Document type": "Amendments tabled in committee",
+            "Committee": "",
+            "Reference": "PE791.134",
+            "Reference_links": [
+              "https://www.europarl.europa.eu/doceo/document/ECON-AM-791134_EN.html"
+            ],
+            "Date": "31/07/2026",
+            "Summary": ""
+          },
+          {
+            "Document type": "Amendments tabled in committee",
+            "Committee": "",
+            "Reference": "PE791.135",
+            "Reference_links": [
+              "https://www.europarl.europa.eu/doceo/document/ECON-AM-791135_EN.html"
+            ],
+            "Date": "31/07/2026",
+            "Summary": ""
+          },
+          {
+            "Document type": "Amendments tabled in committee",
+            "Committee": "",
+            "Reference": "PE791.136",
+            "Reference_links": [
+              "https://www.europarl.europa.eu/doceo/document/ECON-AM-791136_EN.html"
+            ],
+            "Date": "31/07/2026",
+            "Summary": ""
+          },
+          {
+            "Document type": "Amendments tabled in committee",
+            "Committee": "",
+            "Reference": "PE791.137",
+            "Reference_links": [
+              "https://www.europarl.europa.eu/doceo/document/ECON-AM-791137_EN.html"
+            ],
+            "Date": "31/07/2026",
+            "Summary": ""
+          },
+          {
+            "Document type": "Committee opinion",
+            "Committee": "BUDG",
+            "Reference": "PE788.811",
+            "Reference_links": [
+              "https://www.europarl.europa.eu/doceo/document/BUDG-AD-788811_EN.html"
+            ],
+            "Date": "05/11/2026",
             "Summary": ""
           }
         ]
@@ -242060,28 +242181,21 @@
             "Reference": "PE787.720",
             "Date": "19/05/2026",
             "Summary": ""
+          },
+          {
+            "Document type": "Contribution",
+            "Parliament/Chamber": "RO_CHAMBER",
+            "Reference": "COM(2025)0940",
+            "Reference_links": [
+              "https://connectfolx.europarl.europa.eu/connefof/app/exp/COM(2025)0940"
+            ],
+            "Date": "10/09/2026",
+            "Summary": ""
           }
         ]
       }
     ],
-    "additional_information": [
-      {
-        "Source": "EP Research Service",
-        "Document": "Briefing",
-        "Document_links": [
-          "https://www.europarl.europa.eu/thinktank/en/document/EPRS_BRI(2026)782659"
-        ],
-        "Date": "16/02/2026"
-      },
-      {
-        "Source": "European Commission",
-        "Document": "EUR-Lex",
-        "Document_links": [
-          "https://eur-lex.europa.eu/search.html?LP_INTER_CODE_NUM=0383*&SUBDOM_INIT=LEGAL_PROCEDURE&DTS_SUBDOM=LEGAL_PROCEDURE&DTS_DOM=EU_LAW&lang=en&locale=en&type=advanced&LP_INTER_CODE_YEAR=2025"
-        ],
-        "Date": ""
-      }
-    ]
+    "additional_information": []
   },
   {
     "content_hash": "f4c2128dd463e681af9da0facd826f7a",
@@ -243786,7 +243900,7 @@
     ]
   },
   {
-    "content_hash": "5754336e8bb8e4e209b1f2f962f317f4",
+    "content_hash": "8b47689dd24ffc8cc709134979964e9c",
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0395(COD)",
     "reference": "2025/0395(COD)",
     "title": "Suspending the application of the rules on extended producer responsibility for batteries and waste batteries and packaging and packaging waste (Omnibus VIII on environmental legislation)",
@@ -243939,9 +244053,15 @@
         "Event": "Matter referred back to the committee responsible for interinstitutional negotiations",
         "Reference": "",
         "Summary": ""
+      },
+      {
+        "Date": "07/12/2026",
+        "Event": "Approval in committee of the text agreed at 1st reading interinstitutional negotiations",
+        "Reference": "",
+        "Summary": ""
       }
     ],
-    "last_action": "20/10/2026 - Matter referred back to the committee responsible for interinstitutional negotiations",
+    "last_action": "07/12/2026 - Approval in committee of the text agreed at 1st reading interinstitutional negotiations",
     "documents": [
       {
         "institution": "European Parliament",
@@ -243988,6 +244108,16 @@
             "Summary_links": [
               "/oeil/en/document-summary?id=1920499"
             ]
+          },
+          {
+            "Document type": "Specific opinion",
+            "Committee": "JURI",
+            "Reference": "PE798.733",
+            "Reference_links": [
+              "https://www.europarl.europa.eu/doceo/document/JURI-AL-798733_EN.html"
+            ],
+            "Date": "04/12/2026",
+            "Summary": ""
           }
         ]
       },
@@ -247465,7 +247595,7 @@
     ]
   },
   {
-    "content_hash": "44a5919bb6ec24245185fc48c14e6403",
+    "content_hash": "8fa74ee396b0cd06437b77884997a060",
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0417(COD)",
     "reference": "2025/0417(COD)",
     "title": "Amending certain production, labelling and certification rules and certain rules on trade with third countries",
@@ -247485,7 +247615,7 @@
           "/oeil/en/procedure-file?reference=2014/0100(COD)"
         ]
       },
-      "Legal basis": "Treaty on the Functioning of the European Union TFEU 294-p7-ac Treaty on the Functioning of the European Union TFEU 043-p2",
+      "Legal basis": "Treaty on the Functioning of the European Union TFEU 043-p2 Treaty on the Functioning of the European Union TFEU 294-p7-ac",
       "Other legal basis": "Rules of Procedure EP 165",
       "Mandatory consultation of other institutions": {
         "text": "European Economic and Social Committee",
@@ -251535,7 +251665,7 @@
     ]
   },
   {
-    "content_hash": "c72756c3a2983852f78ec82ef2faaedd",
+    "content_hash": "4ae7a93859a501568a5461723f65d97c",
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0540(COD)",
     "reference": "2025/0540(COD)",
     "title": "Union support for asylum, migration and integration 2028\u20132034",
@@ -251550,7 +251680,7 @@
       "Procedure type": "COD - Ordinary legislative procedure (ex-codecision procedure)",
       "Procedure subtype": "Legislation",
       "Legislative instrument": "Regulation",
-      "Legal basis": "Rules of Procedure EP 58 Treaty on the Functioning of the European Union TFEU 078-p2 Treaty on the Functioning of the European Union TFEU 079-p4 Treaty on the Functioning of the European Union TFEU 079-p2",
+      "Legal basis": "Rules of Procedure EP 58 Treaty on the Functioning of the European Union TFEU 078-p2 Treaty on the Functioning of the European Union TFEU 079-p2 Treaty on the Functioning of the European Union TFEU 079-p4",
       "Stage reached in procedure": "Awaiting Parliament's position in 1st reading",
       "Committee dossier": "LIBE/10/03652"
     },
@@ -257296,7 +257426,7 @@
     ]
   },
   {
-    "content_hash": "4039f2de0f0b52573fd24da51b86b7f9",
+    "content_hash": "0e698bb84857e786259da20f30f9ae08",
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0059(COD)",
     "reference": "2026/0059(COD)",
     "title": "Combating\u00a0firearms trafficking and other firearms-related offences",
@@ -257317,7 +257447,8 @@
           "/oeil/en/procedure-file?reference=2022/0167(COD)"
         ]
       },
-      "Legal basis": "Treaty on the Functioning of the European Union TFEU 083-p1-a1 Treaty on the Functioning of the European Union TFEU 083-p2",
+      "Legal basis": "Treaty on the Functioning of the European Union TFEU 083-p2 Treaty on the Functioning of the European Union TFEU 083-p1-a1",
+      "Other legal basis": "Rules of Procedure EP 165",
       "Stage reached in procedure": "Awaiting committee decision",
       "Committee dossier": "LIBE/10/05357"
     },
@@ -257387,9 +257518,21 @@
         "Event": "Committee referral announced in Parliament, 1st reading",
         "Reference": "",
         "Summary": ""
+      },
+      {
+        "Date": "07/12/2026",
+        "Event": "Vote in committee, 1st reading",
+        "Reference": "",
+        "Summary": ""
+      },
+      {
+        "Date": "07/12/2026",
+        "Event": "Committee decision to open interinstitutional negotiations with report adopted in committee",
+        "Reference": "",
+        "Summary": ""
       }
     ],
-    "last_action": "25/03/2026 - Committee referral announced in Parliament, 1st reading",
+    "last_action": "07/12/2026 - Committee decision to open interinstitutional negotiations with report adopted in committee",
     "documents": [
       {
         "institution": "European Parliament",
@@ -257402,6 +257545,16 @@
               "https://www.europarl.europa.eu/doceo/document/LIBE-PR-790203_EN.html"
             ],
             "Date": "26/06/2026",
+            "Summary": ""
+          },
+          {
+            "Document type": "Amendments tabled in committee",
+            "Committee": "",
+            "Reference": "PE792.103",
+            "Reference_links": [
+              "https://www.europarl.europa.eu/doceo/document/LIBE-AM-792103_EN.html"
+            ],
+            "Date": "09/09/2026",
             "Summary": ""
           }
         ]
@@ -257509,7 +257662,7 @@
     ]
   },
   {
-    "content_hash": "4981c560acad1c5a000f16d9ff3e1a30",
+    "content_hash": "b04a86f2aa8a1647e69cbbbe8752b846",
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0068(COD)",
     "reference": "2026/0068(COD)",
     "title": "Acceleration of industrial capacity and decarbonisation in strategic sectors (Industrial Accelerator Act)",
@@ -257539,7 +257692,7 @@
           "/oeil/en/procedure-file?reference=2023/0081(COD)"
         ]
       },
-      "Legal basis": "Rules of Procedure EP 58 Treaty on the Functioning of the European Union TFEU 207-p2 Treaty on the Functioning of the European Union TFEU 114",
+      "Legal basis": "Rules of Procedure EP 58 Treaty on the Functioning of the European Union TFEU 114 Treaty on the Functioning of the European Union TFEU 207-p2",
       "Mandatory consultation of other institutions": {
         "text": "European Economic and Social Committee",
         "links": [
@@ -257588,26 +257741,26 @@
           },
           {
             "Joint committee responsible": "",
-            "Rapporteur": "Shadow rapporteur SOKOL Tomislav (EPP) GOTINK Dirk (EPP) DE LA HOZ QUINTANO Ra\u00fal (EPP) VAN BREMPT Kathleen (S&D) GEIER Jens (S&D) BORCHIA Paolo (PfE) TOVAGLIERI Isabella (PfE) DOSTALOVA Klara (PfE) POLATO Daniele (ECR) OBAJTEK Daniel (ECR) VIVALDINI Mariateresa (ECR) GROOTHUIS Bart (Renew) MINCHEV Nikola (Renew) MATTHIEU Sara (Greens/EFA) CORMAND David (Greens/EFA) KENNES Rudi (The Left) MESURE Marina (The Left) GEDIN Hanna (The Left) SYPNIEWSKI Marcin (ESN)",
+            "Rapporteur": "Shadow rapporteur DE LA HOZ QUINTANO Ra\u00fal (EPP) SOKOL Tomislav (EPP) GOTINK Dirk (EPP) GEIER Jens (S&D) VAN BREMPT Kathleen (S&D) DOSTALOVA Klara (PfE) BORCHIA Paolo (PfE) TOVAGLIERI Isabella (PfE) VIVALDINI Mariateresa (ECR) OBAJTEK Daniel (ECR) POLATO Daniele (ECR) MINCHEV Nikola (Renew) GROOTHUIS Bart (Renew) CORMAND David (Greens/EFA) MATTHIEU Sara (Greens/EFA) MESURE Marina (The Left) GEDIN Hanna (The Left) KENNES Rudi (The Left) SYPNIEWSKI Marcin (ESN)",
             "Rapporteur_links": [
+              "https://www.europarl.europa.eu/meps/en/257030",
               "https://www.europarl.europa.eu/meps/en/197417",
               "https://www.europarl.europa.eu/meps/en/97399",
-              "https://www.europarl.europa.eu/meps/en/257030",
-              "https://www.europarl.europa.eu/meps/en/5729",
               "https://www.europarl.europa.eu/meps/en/96833",
+              "https://www.europarl.europa.eu/meps/en/5729",
+              "https://www.europarl.europa.eu/meps/en/256853",
               "https://www.europarl.europa.eu/meps/en/101039",
               "https://www.europarl.europa.eu/meps/en/197580",
-              "https://www.europarl.europa.eu/meps/en/256853",
-              "https://www.europarl.europa.eu/meps/en/257145",
-              "https://www.europarl.europa.eu/meps/en/257058",
               "https://www.europarl.europa.eu/meps/en/257143",
-              "https://www.europarl.europa.eu/meps/en/197780",
+              "https://www.europarl.europa.eu/meps/en/257058",
+              "https://www.europarl.europa.eu/meps/en/257145",
               "https://www.europarl.europa.eu/meps/en/257259",
-              "https://www.europarl.europa.eu/meps/en/208722",
+              "https://www.europarl.europa.eu/meps/en/197780",
               "https://www.europarl.europa.eu/meps/en/197503",
-              "https://www.europarl.europa.eu/meps/en/256890",
+              "https://www.europarl.europa.eu/meps/en/208722",
               "https://www.europarl.europa.eu/meps/en/236053",
               "https://www.europarl.europa.eu/meps/en/257092",
+              "https://www.europarl.europa.eu/meps/en/256890",
               "https://www.europarl.europa.eu/meps/en/257070"
             ],
             "Appointed": ""
@@ -259441,11 +259594,11 @@
     ]
   },
   {
-    "content_hash": "08bacf34a0747d2f83cb4a1eab9a9c50",
+    "content_hash": "dbb3ff3121996d5b691a77f901c684be",
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0111(COD)",
     "reference": "2026/0111(COD)",
     "title": "Implementation into Union law of the latest measures adopted by regional fisheries management organisations",
-    "status": "Awaiting committee decision",
+    "status": "Awaiting Parliament's position in 1st reading",
     "subjects": [
       "3.15.01 Fish stocks, conservation of fishery resources",
       "3.15.04 Management of fisheries, fisheries, fishing grounds",
@@ -259478,7 +259631,7 @@
           "http://www.eesc.europa.eu/"
         ]
       },
-      "Stage reached in procedure": "Awaiting committee decision",
+      "Stage reached in procedure": "Awaiting Parliament's position in 1st reading",
       "Committee dossier": "PECH/10/05839"
     },
     "key_players": [
@@ -259561,9 +259714,18 @@
         "Event": "Committee decision to open interinstitutional negotiations with report adopted in committee",
         "Reference": "",
         "Summary": ""
+      },
+      {
+        "Date": "07/12/2026",
+        "Event": "Committee report tabled for plenary, 1st reading",
+        "Reference": "A10-0332/2026",
+        "Reference_links": [
+          "https://www.europarl.europa.eu/doceo/document/A-10-2026-0332_EN.html"
+        ],
+        "Summary": ""
       }
     ],
-    "last_action": "03/12/2026 - Committee decision to open interinstitutional negotiations with report adopted in committee",
+    "last_action": "07/12/2026 - Committee report tabled for plenary, 1st reading",
     "documents": [
       {
         "institution": "European Parliament",
@@ -259586,6 +259748,16 @@
               "https://www.europarl.europa.eu/doceo/document/PECH-AM-796461_EN.html"
             ],
             "Date": "21/10/2026",
+            "Summary": ""
+          },
+          {
+            "Document type": "Committee report tabled for plenary, 1st reading/single reading",
+            "Committee": "",
+            "Reference": "A10-0332/2026",
+            "Reference_links": [
+              "https://www.europarl.europa.eu/doceo/document/A-10-2026-0332_EN.html"
+            ],
+            "Date": "07/12/2026",
             "Summary": ""
           }
         ]
@@ -260640,7 +260812,7 @@
     ]
   },
   {
-    "content_hash": "1de7c077fad312579cd2cbbdd46d3f9b",
+    "content_hash": "94e912c871f3b0cc368996d639368bc5",
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0139(COD)",
     "reference": "2026/0139(COD)",
     "title": "Chips Act 2.0",
@@ -260660,7 +260832,7 @@
           "/oeil/en/procedure-file?reference=2022/0032(COD)"
         ]
       },
-      "Legal basis": "Rules of Procedure EP 58 Treaty on the Functioning of the European Union TFEU 173-p3 Treaty on the Functioning of the European Union TFEU 114",
+      "Legal basis": "Rules of Procedure EP 58 Treaty on the Functioning of the European Union TFEU 114 Treaty on the Functioning of the European Union TFEU 173-p3",
       "Mandatory consultation of other institutions": {
         "text": "European Economic and Social Committee",
         "links": [
@@ -262347,7 +262519,7 @@
     ]
   },
   {
-    "content_hash": "935e46f925d476722c41ccfc80482aba",
+    "content_hash": "294b337d1b9e606b332fbd88fb15a8d5",
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0210(COD)",
     "reference": "2026/0210(COD)",
     "title": "Maritime transport: monitoring, reporting and verification and alignment with revisions of the EU Emissions Trading System",
@@ -262397,7 +262569,7 @@
           },
           {
             "Committee responsible": "",
-            "Rapporteur": "Shadow rapporteur CORRADO Annalisa (S&D) KNOTEK Ond\u0159ej (PfE) PROCACCINI Nicola (ECR) WIESNER Emma (Renew) BLOSS Michael (Greens/EFA) ANDERSSON Li (The Left) ARNDT Anja (ESN)",
+            "Rapporteur": "Shadow rapporteur CORRADO Annalisa (S&D) KNOTEK Ond\u0159ej (PfE) PROCACCINI Nicola (ECR) YTTERELL Emma (Renew) BLOSS Michael (Greens/EFA) ANDERSSON Li (The Left) ARNDT Anja (ESN)",
             "Rapporteur_links": [
               "https://www.europarl.europa.eu/meps/en/257169",
               "https://www.europarl.europa.eu/meps/en/197528",
@@ -262455,9 +262627,15 @@
         "Event": "Committee referral announced in Parliament, 1st reading",
         "Reference": "",
         "Summary": ""
+      },
+      {
+        "Date": "07/12/2026",
+        "Event": "Vote in committee, 1st reading",
+        "Reference": "",
+        "Summary": ""
       }
     ],
-    "last_action": "17/09/2026 - Committee referral announced in Parliament, 1st reading",
+    "last_action": "07/12/2026 - Vote in committee, 1st reading",
     "documents": [
       {
         "institution": "European Parliament",
@@ -262470,6 +262648,26 @@
               "https://www.europarl.europa.eu/doceo/document/ENVI-PR-791997_EN.html"
             ],
             "Date": "15/09/2026",
+            "Summary": ""
+          },
+          {
+            "Document type": "Amendments tabled in committee",
+            "Committee": "",
+            "Reference": "PE796.426",
+            "Reference_links": [
+              "https://www.europarl.europa.eu/doceo/document/ENVI-AM-796426_EN.html"
+            ],
+            "Date": "15/10/2026",
+            "Summary": ""
+          },
+          {
+            "Document type": "Committee opinion",
+            "Committee": "TRAN",
+            "Reference": "PE796.227",
+            "Reference_links": [
+              "https://www.europarl.europa.eu/doceo/document/TRAN-AD-796227_EN.html"
+            ],
+            "Date": "26/11/2026",
             "Summary": ""
           }
         ]
@@ -262491,6 +262689,28 @@
             ]
           }
         ]
+      },
+      {
+        "institution": "National parliaments",
+        "rows": [
+          {
+            "Document type": "Reasoned opinion",
+            "Parliament/Chamber": "IT_CHAMBER",
+            "Reference": "PE797.536",
+            "Date": "03/11/2026",
+            "Summary": ""
+          },
+          {
+            "Document type": "Contribution",
+            "Parliament/Chamber": "RO_SENATE",
+            "Reference": "COM(2026)0620",
+            "Reference_links": [
+              "https://connectfolx.europarl.europa.eu/connefof/app/exp/COM(2026)0620"
+            ],
+            "Date": "13/11/2026",
+            "Summary": ""
+          }
+        ]
       }
     ],
     "additional_information": [
@@ -262505,7 +262725,7 @@
     ]
   },
   {
-    "content_hash": "11fe6246becf22596f0860f222614de0",
+    "content_hash": "c73fbb1ce67c3e961a4fb7cced01c9bf",
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0211(COD)",
     "reference": "2026/0211(COD)",
     "title": "EU Emissions Trading System: heat and fuel benchmark values for 2026\u20132030",
@@ -262661,9 +262881,19 @@
         "Event": "Matter referred back to the committee responsible for interinstitutional negotiations",
         "Reference": "",
         "Summary": ""
+      },
+      {
+        "Date": "07/12/2026",
+        "Event": "Approval in committee of the text agreed at 1st reading interinstitutional negotiations",
+        "Reference": "PE798.526 GEDA/A/(2026)006868",
+        "Reference_links": [
+          "https://www.europarl.europa.eu/RegData/commissions/envi/inag/2026/11-18/ENVI_AG(2026)798526_EN.pdf",
+          "https://www.europarl.europa.eu/RegData/commissions/envi/lcag/2026/11-18/ENVI_LA(2026)006868_EN.pdf"
+        ],
+        "Summary": ""
       }
     ],
-    "last_action": "22/10/2026 - Matter referred back to the committee responsible for interinstitutional negotiations",
+    "last_action": "07/12/2026 - Approval in committee of the text agreed at 1st reading interinstitutional negotiations",
     "documents": [
       {
         "institution": "European Parliament",
@@ -262700,6 +262930,30 @@
             "Summary_links": [
               "/oeil/en/document-summary?id=1920913"
             ]
+          },
+          {
+            "Document type": "Text agreed during interinstitutional negotiations",
+            "Committee": "",
+            "Reference": "PE798.526",
+            "Reference_links": [
+              "https://www.europarl.europa.eu/RegData/commissions/envi/inag/2026/11-18/ENVI_AG(2026)798526_EN.pdf"
+            ],
+            "Date": "18/11/2026",
+            "Summary": ""
+          }
+        ]
+      },
+      {
+        "institution": "Council of the EU",
+        "rows": [
+          {
+            "Document type": "Coreper letter confirming interinstitutional agreement",
+            "Reference": "GEDA/A/(2026)006868",
+            "Reference_links": [
+              "https://www.europarl.europa.eu/RegData/commissions/envi/lcag/2026/11-18/ENVI_LA(2026)006868_EN.pdf"
+            ],
+            "Date": "18/11/2026",
+            "Summary": ""
           }
         ]
       },
@@ -262733,6 +262987,23 @@
             ],
             "Date": "22/10/2026",
             "Summary": ""
+          },
+          {
+            "Document type": "Contribution",
+            "Parliament/Chamber": "RO_SENATE",
+            "Reference": "COM(2026)0619",
+            "Reference_links": [
+              "https://connectfolx.europarl.europa.eu/connefof/app/exp/COM(2026)0619"
+            ],
+            "Date": "13/11/2026",
+            "Summary": ""
+          },
+          {
+            "Document type": "Reasoned opinion",
+            "Parliament/Chamber": "IT_CHAMBER",
+            "Reference": "PE797.533",
+            "Date": "25/11/2026",
+            "Summary": ""
           }
         ]
       },
@@ -262764,7 +263035,7 @@
     ]
   },
   {
-    "content_hash": "7f14246f583f049064e8ceacc54e9fb9",
+    "content_hash": "b8a771f9827fe42898a8ef4f7ac9c987",
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0212(COD)",
     "reference": "2026/0212(COD)",
     "title": "EU Emissions Trading System and market stability reserve: competitiveness and cost-effective decarbonisation",
@@ -262813,10 +263084,9 @@
           },
           {
             "Committee responsible": "",
-            "Rapporteur": "Shadow rapporteur CHAHIM Mohammed (S&D) KNOTEK Ond\u0159ej (PfE) VONDRA Alexandr (ECR) WIESNER Emma (Renew) BLOSS Michael (Greens/EFA) ANDERSSON Li (The Left) ARNDT Anja (ESN)",
+            "Rapporteur": "Shadow rapporteur CHAHIM Mohammed (S&D) VONDRA Alexandr (ECR) YTTERELL Emma (Renew) BLOSS Michael (Greens/EFA) ANDERSSON Li (The Left) ARNDT Anja (ESN)",
             "Rapporteur_links": [
               "https://www.europarl.europa.eu/meps/en/197782",
-              "https://www.europarl.europa.eu/meps/en/197528",
               "https://www.europarl.europa.eu/meps/en/197537",
               "https://www.europarl.europa.eu/meps/en/214839",
               "https://www.europarl.europa.eu/meps/en/197449",
@@ -262871,9 +263141,15 @@
         "Event": "Committee referral announced in Parliament, 1st reading",
         "Reference": "",
         "Summary": ""
+      },
+      {
+        "Date": "07/12/2026",
+        "Event": "Vote in committee, 1st reading",
+        "Reference": "",
+        "Summary": ""
       }
     ],
-    "last_action": "17/09/2026 - Committee referral announced in Parliament, 1st reading",
+    "last_action": "07/12/2026 - Vote in committee, 1st reading",
     "documents": [
       {
         "institution": "European Parliament",
@@ -262886,6 +263162,166 @@
               "https://www.europarl.europa.eu/doceo/document/ENVI-PR-791996_EN.html"
             ],
             "Date": "15/09/2026",
+            "Summary": ""
+          },
+          {
+            "Document type": "Amendments tabled in committee",
+            "Committee": "",
+            "Reference": "PE796.487",
+            "Reference_links": [
+              "https://www.europarl.europa.eu/doceo/document/ENVI-AM-796487_EN.html"
+            ],
+            "Date": "13/10/2026",
+            "Summary": ""
+          },
+          {
+            "Document type": "Amendments tabled in committee",
+            "Committee": "",
+            "Reference": "PE796.488",
+            "Reference_links": [
+              "https://www.europarl.europa.eu/doceo/document/ENVI-AM-796488_EN.html"
+            ],
+            "Date": "13/10/2026",
+            "Summary": ""
+          },
+          {
+            "Document type": "Amendments tabled in committee",
+            "Committee": "",
+            "Reference": "PE796.490",
+            "Reference_links": [
+              "https://www.europarl.europa.eu/doceo/document/ENVI-AM-796490_EN.html"
+            ],
+            "Date": "13/10/2026",
+            "Summary": ""
+          },
+          {
+            "Document type": "Amendments tabled in committee",
+            "Committee": "",
+            "Reference": "PE796.489",
+            "Reference_links": [
+              "https://www.europarl.europa.eu/doceo/document/ENVI-AM-796489_EN.html"
+            ],
+            "Date": "20/10/2026",
+            "Summary": ""
+          },
+          {
+            "Document type": "Amendments tabled in committee",
+            "Committee": "",
+            "Reference": "PE796.491",
+            "Reference_links": [
+              "https://www.europarl.europa.eu/doceo/document/ENVI-AM-796491_EN.html"
+            ],
+            "Date": "20/10/2026",
+            "Summary": ""
+          },
+          {
+            "Document type": "Amendments tabled in committee",
+            "Committee": "",
+            "Reference": "PE796.492",
+            "Reference_links": [
+              "https://www.europarl.europa.eu/doceo/document/ENVI-AM-796492_EN.html"
+            ],
+            "Date": "20/10/2026",
+            "Summary": ""
+          },
+          {
+            "Document type": "Amendments tabled in committee",
+            "Committee": "",
+            "Reference": "PE796.493",
+            "Reference_links": [
+              "https://www.europarl.europa.eu/doceo/document/ENVI-AM-796493_EN.html"
+            ],
+            "Date": "20/10/2026",
+            "Summary": ""
+          },
+          {
+            "Document type": "Amendments tabled in committee",
+            "Committee": "",
+            "Reference": "PE796.494",
+            "Reference_links": [
+              "https://www.europarl.europa.eu/doceo/document/ENVI-AM-796494_EN.html"
+            ],
+            "Date": "20/10/2026",
+            "Summary": ""
+          },
+          {
+            "Document type": "Amendments tabled in committee",
+            "Committee": "",
+            "Reference": "PE796.495",
+            "Reference_links": [
+              "https://www.europarl.europa.eu/doceo/document/ENVI-AM-796495_EN.html"
+            ],
+            "Date": "20/10/2026",
+            "Summary": ""
+          },
+          {
+            "Document type": "Amendments tabled in committee",
+            "Committee": "",
+            "Reference": "PE796.496",
+            "Reference_links": [
+              "https://www.europarl.europa.eu/doceo/document/ENVI-AM-796496_EN.html"
+            ],
+            "Date": "20/10/2026",
+            "Summary": ""
+          },
+          {
+            "Document type": "Amendments tabled in committee",
+            "Committee": "",
+            "Reference": "PE796.250",
+            "Reference_links": [
+              "https://www.europarl.europa.eu/doceo/document/ENVI-AM-796250_EN.html"
+            ],
+            "Date": "21/10/2026",
+            "Summary": ""
+          },
+          {
+            "Document type": "Amendments tabled in committee",
+            "Committee": "",
+            "Reference": "PE796.486",
+            "Reference_links": [
+              "https://www.europarl.europa.eu/doceo/document/ENVI-AM-796486_EN.html"
+            ],
+            "Date": "21/10/2026",
+            "Summary": ""
+          },
+          {
+            "Document type": "Amendments tabled in committee",
+            "Committee": "",
+            "Reference": "PE796.497",
+            "Reference_links": [
+              "https://www.europarl.europa.eu/doceo/document/ENVI-AM-796497_EN.html"
+            ],
+            "Date": "21/10/2026",
+            "Summary": ""
+          },
+          {
+            "Document type": "Amendments tabled in committee",
+            "Committee": "",
+            "Reference": "PE796.499",
+            "Reference_links": [
+              "https://www.europarl.europa.eu/doceo/document/ENVI-AM-796499_EN.html"
+            ],
+            "Date": "21/10/2026",
+            "Summary": ""
+          },
+          {
+            "Document type": "Committee opinion",
+            "Committee": "BUDG",
+            "Reference": "PE796.539",
+            "Reference_links": [
+              "https://www.europarl.europa.eu/doceo/document/BUDG-AD-796539_EN.html"
+            ],
+            "Date": "20/11/2026",
+            "Summary": ""
+          },
+          {
+            "Document type": "Committee opinion",
+            "Committee": "TRAN",
+            "Reference": "PE796.151",
+            "Reference_links": [
+              "https://www.europarl.europa.eu/doceo/document/TRAN-AD-796151_EN.html"
+            ],
+            "Date": "26/11/2026",
             "Summary": ""
           }
         ]
@@ -262937,6 +263373,65 @@
               "https://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=SWD:2026:0618:FIN:EN:PDF"
             ],
             "Date": "17/07/2026",
+            "Summary": ""
+          }
+        ]
+      },
+      {
+        "institution": "National parliaments",
+        "rows": [
+          {
+            "Document type": "Contribution",
+            "Parliament/Chamber": "CZ_SENATE",
+            "Reference": "COM(2026)0616",
+            "Reference_links": [
+              "https://connectfolx.europarl.europa.eu/connefof/app/exp/COM(2026)0616"
+            ],
+            "Date": "22/10/2026",
+            "Summary": ""
+          },
+          {
+            "Document type": "Contribution",
+            "Parliament/Chamber": "DE_BUNDESRAT",
+            "Reference": "COM(2026)0616",
+            "Reference_links": [
+              "https://connectfolx.europarl.europa.eu/connefof/app/exp/COM(2026)0616"
+            ],
+            "Date": "05/11/2026",
+            "Summary": ""
+          },
+          {
+            "Document type": "Contribution",
+            "Parliament/Chamber": "PT_PARLIAMENT",
+            "Reference": "COM(2026)0616",
+            "Reference_links": [
+              "https://connectfolx.europarl.europa.eu/connefof/app/exp/COM(2026)0616"
+            ],
+            "Date": "09/11/2026",
+            "Summary": ""
+          },
+          {
+            "Document type": "Contribution",
+            "Parliament/Chamber": "RO_SENATE",
+            "Reference": "COM(2026)0616",
+            "Reference_links": [
+              "https://connectfolx.europarl.europa.eu/connefof/app/exp/COM(2026)0616"
+            ],
+            "Date": "19/11/2026",
+            "Summary": ""
+          },
+          {
+            "Document type": "Reasoned opinion",
+            "Parliament/Chamber": "IT_SENATE",
+            "Reference": "PE797.532",
+            "Date": "23/11/2026",
+            "Summary": ""
+          },
+          {
+            "Document type": "Reasoned opinion",
+            "Parliament/Chamber": "IT_CHAMBER",
+            "Reference": "PE798.596",
+            "Date": "23/11/2026",
             "Summary": ""
           }
         ]
