@@ -189443,7 +189443,7 @@
     ]
   },
   {
-    "content_hash": "edaaa9254feb683c8aa63520051a96ca",
+    "content_hash": "609c287bd39413b6cb9edc54e7c5dda6",
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2023/0311(COD)",
     "reference": "2023/0311(COD)",
     "title": "Establishing the European Disability Card and the European Parking Card for persons with disabilities",
@@ -189456,7 +189456,7 @@
       "Procedure type": "COD - Ordinary legislative procedure (ex-codecision procedure)",
       "Procedure subtype": "Legislation",
       "Legislative instrument": "Directive",
-      "Legal basis": "Rules of Procedure EP 57_o Treaty on the Functioning of the European Union TFEU 021-p2 Treaty on the Functioning of the European Union TFEU 053-p1",
+      "Legal basis": "Rules of Procedure EP 57_o Treaty on the Functioning of the European Union TFEU 053-p1 Treaty on the Functioning of the European Union TFEU 021-p2",
       "Other legal basis": "Rules of Procedure EP 165",
       "Mandatory consultation of other institutions": {
         "text": "European Economic and Social Committee European Committee of the Regions",
@@ -200694,11 +200694,11 @@
     ]
   },
   {
-    "content_hash": "ef0c461b81d1d0bbf995b464ed5c0102",
+    "content_hash": "3f062a72cb659007ea1db067c592a04f",
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2023/0439(COD)",
     "reference": "2023/0439(COD)",
     "title": "Combating illegal immigration: minimum rules to prevent and counter the facilitation of unauthorised entry, transit and stay in the Union",
-    "status": "Awaiting committee decision",
+    "status": "Awaiting Parliament's position in 1st reading",
     "subjects": [
       "7.10.08 Migration policy",
       "7.40 Judicial cooperation"
@@ -200716,7 +200716,7 @@
         ]
       },
       "Legal basis": "Treaty on the Functioning of the European Union TFEU 083-p2",
-      "Stage reached in procedure": "Awaiting committee decision",
+      "Stage reached in procedure": "Awaiting Parliament's position in 1st reading",
       "Committee dossier": "LIBE/10/00280"
     },
     "key_players": [
@@ -200841,9 +200841,18 @@
         "Event": "Committee decision to open interinstitutional negotiations with report adopted in committee",
         "Reference": "",
         "Summary": ""
+      },
+      {
+        "Date": "09/12/2026",
+        "Event": "Committee report tabled for plenary, 1st reading",
+        "Reference": "A10-0336/2026",
+        "Reference_links": [
+          "https://www.europarl.europa.eu/doceo/document/A-10-2026-0336_EN.html"
+        ],
+        "Summary": ""
       }
     ],
-    "last_action": "07/12/2026 - Committee decision to open interinstitutional negotiations with report adopted in committee",
+    "last_action": "09/12/2026 - Committee report tabled for plenary, 1st reading",
     "documents": [
       {
         "institution": "European Parliament",
@@ -200866,6 +200875,16 @@
               "https://www.europarl.europa.eu/doceo/document/LIBE-AM-773119_EN.html"
             ],
             "Date": "28/04/2025",
+            "Summary": ""
+          },
+          {
+            "Document type": "Committee report tabled for plenary, 1st reading/single reading",
+            "Committee": "",
+            "Reference": "A10-0336/2026",
+            "Reference_links": [
+              "https://www.europarl.europa.eu/doceo/document/A-10-2026-0336_EN.html"
+            ],
+            "Date": "09/12/2026",
             "Summary": ""
           }
         ]
@@ -207387,7 +207406,7 @@
     ]
   },
   {
-    "content_hash": "778540c216866d27534e1efe9541492f",
+    "content_hash": "ea50c3b894321a094ee78c6b71d66bbb",
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2024/0035(COD)",
     "reference": "2024/0035(COD)",
     "title": "Combating the sexual abuse and sexual exploitation of children and child sexual abuse material. Recast",
@@ -207403,7 +207422,7 @@
       "Procedure type": "COD - Ordinary legislative procedure (ex-codecision procedure)",
       "Procedure subtype": "Recast",
       "Legislative instrument": "Directive",
-      "Legal basis": "Rules of Procedure EP 57_o Rules of Procedure EP 113 Treaty on the Functioning of the European Union TFEU 082-p2 Treaty on the Functioning of the European Union TFEU 083-p1-a1",
+      "Legal basis": "Rules of Procedure EP 57_o Rules of Procedure EP 113 Treaty on the Functioning of the European Union TFEU 083-p1-a1 Treaty on the Functioning of the European Union TFEU 082-p2",
       "Other legal basis": "Rules of Procedure EP 165",
       "Stage reached in procedure": "Awaiting Parliament's position in 1st reading",
       "Committee dossier": "LIBE/10/00339"
@@ -222748,7 +222767,7 @@
     ]
   },
   {
-    "content_hash": "87de7b4e0f0e4cb0cce1c54887afec8a",
+    "content_hash": "b3c4de937cbe60878a80a547e59c6541",
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0097(COD)",
     "reference": "2025/0097(COD)",
     "title": "Periodic roadworthiness tests and technical roadside inspection (Roadworthiness package)",
@@ -222770,7 +222789,7 @@
           "/oeil/en/procedure-file?reference=2012/0184(COD)"
         ]
       },
-      "Legal basis": "Treaty on the Functioning of the European Union TFEU 294-p7-ac Treaty on the Functioning of the European Union TFEU 091-p1",
+      "Legal basis": "Treaty on the Functioning of the European Union TFEU 091-p1 Treaty on the Functioning of the European Union TFEU 294-p7-ac",
       "Mandatory consultation of other institutions": {
         "text": "European Economic and Social Committee European Committee of the Regions",
         "links": [
@@ -230047,7 +230066,7 @@
     ]
   },
   {
-    "content_hash": "5d3b8bab980e463aebf1d7b67c75a05b",
+    "content_hash": "357e09856648342b700f532adfceaf29",
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0222(COD)",
     "reference": "2025/0222(COD)",
     "title": "Erasmus+ programme 2028\u20132034",
@@ -230068,7 +230087,7 @@
           "/oeil/en/procedure-file?reference=2018/0230(COD)"
         ]
       },
-      "Legal basis": "Rules of Procedure EP 58 Treaty on the Functioning of the European Union TFEU 166-p4 Treaty on the Functioning of the European Union TFEU 165-p4 Treaty on the Functioning of the European Union TFEU 214-p5",
+      "Legal basis": "Rules of Procedure EP 58 Treaty on the Functioning of the European Union TFEU 165-p4 Treaty on the Functioning of the European Union TFEU 166-p4 Treaty on the Functioning of the European Union TFEU 214-p5",
       "Other legal basis": "Rules of Procedure EP 165",
       "Mandatory consultation of other institutions": {
         "text": "European Economic and Social Committee European Committee of the Regions",
@@ -230913,7 +230932,7 @@
     ]
   },
   {
-    "content_hash": "55aa8f1adb24a690a730dd92a4912dfd",
+    "content_hash": "752e8b6cbcc1aacdd81200682af44fff",
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0227(COD)",
     "reference": "2025/0227(COD)",
     "title": "Global Europe",
@@ -230928,7 +230947,7 @@
       "Procedure type": "COD - Ordinary legislative procedure (ex-codecision procedure)",
       "Procedure subtype": "Legislation",
       "Legislative instrument": "Regulation",
-      "Legal basis": "Rules of Procedure EP 58 Rules of Procedure EP 59 Treaty on the Functioning of the European Union TFEU 322-p1 Treaty on the Functioning of the European Union TFEU 209-p2 Treaty on the Functioning of the European Union TFEU 209-p1 Treaty on the Functioning of the European Union TFEU 212",
+      "Legal basis": "Rules of Procedure EP 58 Rules of Procedure EP 59 Treaty on the Functioning of the European Union TFEU 209-p1 Treaty on the Functioning of the European Union TFEU 212 Treaty on the Functioning of the European Union TFEU 209-p2 Treaty on the Functioning of the European Union TFEU 322-p1",
       "Mandatory consultation of other institutions": {
         "text": "European Court of Auditors",
         "links": [
@@ -231752,7 +231771,7 @@
     ]
   },
   {
-    "content_hash": "e0d1770d7c46ed167124f0f50fc299b5",
+    "content_hash": "63dbb777ad2df12f3010f89c6a50653b",
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0235(COD)",
     "reference": "2025/0235(COD)",
     "title": "Common Fisheries Policy 2028\u20132034",
@@ -231768,7 +231787,7 @@
       "Procedure type": "COD - Ordinary legislative procedure (ex-codecision procedure)",
       "Procedure subtype": "Legislation",
       "Legislative instrument": "Regulation",
-      "Legal basis": "Rules of Procedure EP 58 Treaty on the Functioning of the European Union TFEU 042-p1 Treaty on the Functioning of the European Union TFEU 173-p3 Treaty on the Functioning of the European Union TFEU 188-p2 Treaty on the Functioning of the European Union TFEU 188 -a1 Treaty on the Functioning of the European Union TFEU 091-p1 Treaty on the Functioning of the European Union TFEU 195-p2 Treaty on the Functioning of the European Union TFEU 349-p1sub1-as1 Treaty on the Functioning of the European Union TFEU 192-p1 Treaty on the Functioning of the European Union TFEU 175-p3 Treaty on the Functioning of the European Union TFEU 194-p2 Treaty on the Functioning of the European Union TFEU 043-p2 Treaty on the Functioning of the European Union TFEU 100-p2",
+      "Legal basis": "Rules of Procedure EP 58 Treaty on the Functioning of the European Union TFEU 173-p3 Treaty on the Functioning of the European Union TFEU 188-p2 Treaty on the Functioning of the European Union TFEU 188 -a1 Treaty on the Functioning of the European Union TFEU 091-p1 Treaty on the Functioning of the European Union TFEU 100-p2 Treaty on the Functioning of the European Union TFEU 349-p1sub1-as1 Treaty on the Functioning of the European Union TFEU 192-p1 Treaty on the Functioning of the European Union TFEU 175-p3 Treaty on the Functioning of the European Union TFEU 194-p2 Treaty on the Functioning of the European Union TFEU 042-p1 Treaty on the Functioning of the European Union TFEU 043-p2 Treaty on the Functioning of the European Union TFEU 195-p2",
       "Mandatory consultation of other institutions": {
         "text": "European Economic and Social Committee European Committee of the Regions",
         "links": [
@@ -232789,7 +232808,7 @@
     ]
   },
   {
-    "content_hash": "db019f2667aa9e6a7c0a62ed43ec5401",
+    "content_hash": "8c20bf3992f5fb9bf68e9db9d490c1a4",
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0238(COD)",
     "reference": "2025/0238(COD)",
     "title": "European Fund for Regional Development and Cohesion Fund 2028\u20132034",
@@ -232803,7 +232822,7 @@
       "Procedure type": "COD - Ordinary legislative procedure (ex-codecision procedure)",
       "Procedure subtype": "Legislation",
       "Legislative instrument": "Regulation",
-      "Legal basis": "Rules of Procedure EP 58 Treaty on the Functioning of the European Union TFEU 349-p1sub1-as1 Treaty on the Functioning of the European Union TFEU 178-p1 Treaty on the Functioning of the European Union TFEU 177-p2 Treaty on the Functioning of the European Union TFEU 177-p1",
+      "Legal basis": "Rules of Procedure EP 58 Treaty on the Functioning of the European Union TFEU 177-p1 Treaty on the Functioning of the European Union TFEU 178-p1 Treaty on the Functioning of the European Union TFEU 349-p1sub1-as1 Treaty on the Functioning of the European Union TFEU 177-p2",
       "Mandatory consultation of other institutions": {
         "text": "European Economic and Social Committee European Committee of the Regions",
         "links": [
@@ -233125,7 +233144,7 @@
     ]
   },
   {
-    "content_hash": "31244d4e934bf40f801cd2a7dee3fec2",
+    "content_hash": "b2ab84b6b1b371ca8ca77ddc12750de4",
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0239(COD)",
     "reference": "2025/0239(COD)",
     "title": "European Social Fund 2028\u20132034",
@@ -233138,7 +233157,7 @@
       "Procedure type": "COD - Ordinary legislative procedure (ex-codecision procedure)",
       "Procedure subtype": "Legislation",
       "Legislative instrument": "Regulation",
-      "Legal basis": "Rules of Procedure EP 58 Treaty on the Functioning of the European Union TFEU 175-p3 Treaty on the Functioning of the European Union TFEU 164",
+      "Legal basis": "Rules of Procedure EP 58 Treaty on the Functioning of the European Union TFEU 164 Treaty on the Functioning of the European Union TFEU 175-p3",
       "Mandatory consultation of other institutions": {
         "text": "European Economic and Social Committee European Committee of the Regions",
         "links": [
@@ -240497,7 +240516,7 @@
     ]
   },
   {
-    "content_hash": "57ebaaca0822974b0aac551e4439786f",
+    "content_hash": "45939a5d5271e64a47c6c716b1cf7b4f",
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0362(COD)",
     "reference": "2025/0362(COD)",
     "title": "Strengthening of the framework for occupational retirement provision",
@@ -240616,7 +240635,10 @@
         "Reference_links": [
           "https://www.europarl.europa.eu/doceo/document/A-10-2026-0302_EN.html"
         ],
-        "Summary": ""
+        "Summary": "Summary",
+        "Summary_links": [
+          "/oeil/en/document-summary?id=1923413"
+        ]
       },
       {
         "Date": "23/11/2026",
@@ -240684,7 +240706,10 @@
               "https://www.europarl.europa.eu/doceo/document/A-10-2026-0302_EN.html"
             ],
             "Date": "16/11/2026",
-            "Summary": ""
+            "Summary": "Summary",
+            "Summary_links": [
+              "/oeil/en/document-summary?id=1923413"
+            ]
           }
         ]
       },
@@ -242198,7 +242223,7 @@
     "additional_information": []
   },
   {
-    "content_hash": "f4c2128dd463e681af9da0facd826f7a",
+    "content_hash": "1f45131c32b4317213e25b36672aafea",
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0384(COD)",
     "reference": "2025/0384(COD)",
     "title": "Monitoring and controlling drug precursors",
@@ -242251,15 +242276,15 @@
           },
           {
             "Joint committee responsible": "",
-            "Rapporteur": "Shadow rapporteur AALTOLA Mika (EPP) INCIR Evin (S&D) BENIFEI Brando (S&D) B\u017dOCH Jaroslav (PfE) INSELVINI Paolo (ECR) CASSART Benoit (Renew) WILM\u00c8S Sophie (Renew) BRICMONT Saskia (Greens/EFA) BOYLAN Lynn (The Left) ANTOCI Giuseppe (The Left)",
+            "Rapporteur": "Shadow rapporteur AALTOLA Mika (EPP) INCIR Evin (S&D) BENIFEI Brando (S&D) B\u017dOCH Jaroslav (PfE) INSELVINI Paolo (ECR) WILM\u00c8S Sophie (Renew) CASSART Benoit (Renew) BRICMONT Saskia (Greens/EFA) BOYLAN Lynn (The Left) ANTOCI Giuseppe (The Left)",
             "Rapporteur_links": [
               "https://www.europarl.europa.eu/meps/en/256810",
               "https://www.europarl.europa.eu/meps/en/197392",
               "https://www.europarl.europa.eu/meps/en/124867",
               "https://www.europarl.europa.eu/meps/en/220840",
               "https://www.europarl.europa.eu/meps/en/257144",
-              "https://www.europarl.europa.eu/meps/en/256891",
               "https://www.europarl.europa.eu/meps/en/220801",
+              "https://www.europarl.europa.eu/meps/en/256891",
               "https://www.europarl.europa.eu/meps/en/197470",
               "https://www.europarl.europa.eu/meps/en/124984",
               "https://www.europarl.europa.eu/meps/en/257138"
@@ -242328,7 +242353,10 @@
         "Reference_links": [
           "https://www.europarl.europa.eu/doceo/document/A-10-2026-0286_EN.html"
         ],
-        "Summary": ""
+        "Summary": "Summary",
+        "Summary_links": [
+          "/oeil/en/document-summary?id=1922449"
+        ]
       },
       {
         "Date": "11/11/2026",
@@ -242386,7 +242414,10 @@
               "https://www.europarl.europa.eu/doceo/document/A-10-2026-0286_EN.html"
             ],
             "Date": "09/11/2026",
-            "Summary": ""
+            "Summary": "Summary",
+            "Summary_links": [
+              "/oeil/en/document-summary?id=1922449"
+            ]
           }
         ]
       },
@@ -247595,7 +247626,7 @@
     ]
   },
   {
-    "content_hash": "8fa74ee396b0cd06437b77884997a060",
+    "content_hash": "44a5919bb6ec24245185fc48c14e6403",
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0417(COD)",
     "reference": "2025/0417(COD)",
     "title": "Amending certain production, labelling and certification rules and certain rules on trade with third countries",
@@ -247615,7 +247646,7 @@
           "/oeil/en/procedure-file?reference=2014/0100(COD)"
         ]
       },
-      "Legal basis": "Treaty on the Functioning of the European Union TFEU 043-p2 Treaty on the Functioning of the European Union TFEU 294-p7-ac",
+      "Legal basis": "Treaty on the Functioning of the European Union TFEU 294-p7-ac Treaty on the Functioning of the European Union TFEU 043-p2",
       "Other legal basis": "Rules of Procedure EP 165",
       "Mandatory consultation of other institutions": {
         "text": "European Economic and Social Committee",
@@ -262519,11 +262550,11 @@
     ]
   },
   {
-    "content_hash": "294b337d1b9e606b332fbd88fb15a8d5",
+    "content_hash": "24668748cdd8e7c463b2d884bec8ab1b",
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0210(COD)",
     "reference": "2026/0210(COD)",
     "title": "Maritime transport: monitoring, reporting and verification and alignment with revisions of the EU Emissions Trading System",
-    "status": "Awaiting committee decision",
+    "status": "Awaiting Parliament's position in 1st reading",
     "subjects": [
       "3.20.03 Maritime transport: passengers and freight",
       "3.70.02 Atmospheric pollution, motor vehicle pollution",
@@ -262549,7 +262580,7 @@
           "http://www.cor.europa.eu/"
         ]
       },
-      "Stage reached in procedure": "Awaiting committee decision",
+      "Stage reached in procedure": "Awaiting Parliament's position in 1st reading",
       "Committee dossier": "ENVI/10/06438"
     },
     "key_players": [
@@ -262569,12 +262600,12 @@
           },
           {
             "Committee responsible": "",
-            "Rapporteur": "Shadow rapporteur CORRADO Annalisa (S&D) KNOTEK Ond\u0159ej (PfE) PROCACCINI Nicola (ECR) YTTERELL Emma (Renew) BLOSS Michael (Greens/EFA) ANDERSSON Li (The Left) ARNDT Anja (ESN)",
+            "Rapporteur": "Shadow rapporteur CORRADO Annalisa (S&D) KNOTEK Ond\u0159ej (PfE) PROCACCINI Nicola (ECR) CANFIN Pascal (Renew) BLOSS Michael (Greens/EFA) ANDERSSON Li (The Left) ARNDT Anja (ESN)",
             "Rapporteur_links": [
               "https://www.europarl.europa.eu/meps/en/257169",
               "https://www.europarl.europa.eu/meps/en/197528",
               "https://www.europarl.europa.eu/meps/en/197820",
-              "https://www.europarl.europa.eu/meps/en/214839",
+              "https://www.europarl.europa.eu/meps/en/96711",
               "https://www.europarl.europa.eu/meps/en/197449",
               "https://www.europarl.europa.eu/meps/en/256805",
               "https://www.europarl.europa.eu/meps/en/256951"
@@ -262633,9 +262664,18 @@
         "Event": "Vote in committee, 1st reading",
         "Reference": "",
         "Summary": ""
+      },
+      {
+        "Date": "08/12/2026",
+        "Event": "Committee report tabled for plenary, 1st reading",
+        "Reference": "A10-0335/2026",
+        "Reference_links": [
+          "https://www.europarl.europa.eu/doceo/document/A-10-2026-0335_EN.html"
+        ],
+        "Summary": ""
       }
     ],
-    "last_action": "07/12/2026 - Vote in committee, 1st reading",
+    "last_action": "08/12/2026 - Committee report tabled for plenary, 1st reading",
     "documents": [
       {
         "institution": "European Parliament",
@@ -262668,6 +262708,16 @@
               "https://www.europarl.europa.eu/doceo/document/TRAN-AD-796227_EN.html"
             ],
             "Date": "26/11/2026",
+            "Summary": ""
+          },
+          {
+            "Document type": "Committee report tabled for plenary, 1st reading/single reading",
+            "Committee": "",
+            "Reference": "A10-0335/2026",
+            "Reference_links": [
+              "https://www.europarl.europa.eu/doceo/document/A-10-2026-0335_EN.html"
+            ],
+            "Date": "08/12/2026",
             "Summary": ""
           }
         ]
@@ -267146,7 +267196,7 @@
     ]
   },
   {
-    "content_hash": "ec8df8d4ecf7ddc925671e8e4af325b6",
+    "content_hash": "37f29b0f0b77b599fd990c362db87aed",
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0346(COD)",
     "reference": "2026/0346(COD)",
     "title": "Convention area of the South East Atlantic Fisheries Organisation (SEAFO): management, conservation and control measures",
@@ -267182,6 +267232,18 @@
         "rows": []
       },
       {
+        "institution": "European Commission",
+        "rows": [
+          {
+            "Commission DG": "Maritime Affairs and Fisheries",
+            "Commission DG_links": [
+              "https://commission.europa.eu/about/departments-and-executive-agencies/maritime-affairs-and-fisheries_en"
+            ],
+            "Commissioner": "KADIS Costas"
+          }
+        ]
+      },
+      {
         "institution": "European Economic and Social Committee",
         "rows": []
       }
@@ -267195,7 +267257,10 @@
           "https://www.europarl.europa.eu/RegData/docs_autres_institutions/commission_europeenne/com/2026/0603/COM_COM(2026)0603_EN.pdf",
           "https://eur-lex.europa.eu/smartapi/cgi/sga_doc?smartapi!celexplus!prod!DocNumber&lg=EN&type_doc=COMfinal&an_doc=2026&nu_doc=0603"
         ],
-        "Summary": ""
+        "Summary": "Summary",
+        "Summary_links": [
+          "/oeil/en/document-summary?id=1923313"
+        ]
       }
     ],
     "last_action": "13/11/2026 - Legislative proposal published",
@@ -267211,7 +267276,10 @@
               "https://eur-lex.europa.eu/smartapi/cgi/sga_doc?smartapi!celexplus!prod!DocNumber&lg=EN&type_doc=COMfinal&an_doc=2026&nu_doc=0603"
             ],
             "Date": "13/11/2026",
-            "Summary": ""
+            "Summary": "Summary",
+            "Summary_links": [
+              "/oeil/en/document-summary?id=1923313"
+            ]
           }
         ]
       }
@@ -267228,7 +267296,7 @@
     ]
   },
   {
-    "content_hash": "4a99ecfcb3cfb26022106925b02c0b0a",
+    "content_hash": "32d9ad4e2daed39ee07e3affea5d40ad",
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0356(COD)",
     "reference": "2026/0356(COD)",
     "title": "Digital Fairness Act",
@@ -267261,18 +267329,25 @@
         "institution": "European Parliament",
         "rows": [
           {
-            "Committee responsible": "IMCO Internal Market and Consumer Protection",
-            "Committee responsible_links": [
-              "http://www.europarl.europa.eu/committees/EN/imco/home.html"
-            ],
-            "Rapporteur": "",
-            "Appointed": ""
+            "Committee responsible": "Pending final decision on the referral"
           }
         ]
       },
       {
         "institution": "Council of the European Union",
         "rows": []
+      },
+      {
+        "institution": "European Commission",
+        "rows": [
+          {
+            "Commission DG": "Justice and Consumers",
+            "Commission DG_links": [
+              "https://commission.europa.eu/about/departments-and-executive-agencies/justice-and-consumers_en"
+            ],
+            "Commissioner": "MCGRATH Michael"
+          }
+        ]
       },
       {
         "institution": "European Economic and Social Committee",
@@ -267285,9 +267360,13 @@
         "Event": "Legislative proposal published",
         "Reference": "COM(2026)1100",
         "Reference_links": [
-          "https://www.europarl.europa.eu/RegData/docs_autres_institutions/commission_europeenne/com/2026/1100/COM_COM(2026)1100_EN.pdf"
+          "https://www.europarl.europa.eu/RegData/docs_autres_institutions/commission_europeenne/com/2026/1100/COM_COM(2026)1100_EN.pdf",
+          "https://eur-lex.europa.eu/smartapi/cgi/sga_doc?smartapi!celexplus!prod!DocNumber&lg=EN&type_doc=COMfinal&an_doc=2026&nu_doc=1100"
         ],
-        "Summary": ""
+        "Summary": "Summary",
+        "Summary_links": [
+          "/oeil/en/document-summary?id=1923119"
+        ]
       }
     ],
     "last_action": "11/11/2026 - Legislative proposal published",
@@ -267299,14 +267378,21 @@
             "Document type": "Legislative proposal",
             "Reference": "COM(2026)1100",
             "Reference_links": [
-              "https://www.europarl.europa.eu/RegData/docs_autres_institutions/commission_europeenne/com/2026/1100/COM_COM(2026)1100_EN.pdf"
+              "https://www.europarl.europa.eu/RegData/docs_autres_institutions/commission_europeenne/com/2026/1100/COM_COM(2026)1100_EN.pdf",
+              "https://eur-lex.europa.eu/smartapi/cgi/sga_doc?smartapi!celexplus!prod!DocNumber&lg=EN&type_doc=COMfinal&an_doc=2026&nu_doc=1100"
             ],
             "Date": "11/11/2026",
-            "Summary": ""
+            "Summary": "Summary",
+            "Summary_links": [
+              "/oeil/en/document-summary?id=1923119"
+            ]
           },
           {
             "Document type": "Document attached to the procedure",
             "Reference": "SEC(2026)1100",
+            "Reference_links": [
+              "https://eur-lex.europa.eu/smartapi/cgi/sga_doc?smartapi!celexplus!prod!DocNumber&lg=EN&type_doc=SECfinal&an_doc=2026&nu_doc=1100"
+            ],
             "Date": "12/11/2026",
             "Summary": ""
           },
