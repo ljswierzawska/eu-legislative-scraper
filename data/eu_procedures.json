@@ -238315,7 +238315,7 @@
     ]
   },
   {
-    "content_hash": "64d15ab09adec3d06921f78c8fe4e9e2",
+    "content_hash": "838aecc1c48b9077338bc286ae465a35",
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0391(COD)",
     "reference": "2025/0391(COD)",
     "title": "Speeding-up environmental assessments (Omnibus VIII on environmental legislation)",
@@ -238329,7 +238329,7 @@
       "Procedure type": "COD - Ordinary legislative procedure (ex-codecision procedure)",
       "Procedure subtype": "Legislation",
       "Legislative instrument": "Regulation",
-      "Legal basis": "Treaty on the Functioning of the European Union TFEU 192-p1 Treaty on the Functioning of the European Union TFEU 294-p7-ac",
+      "Legal basis": "Treaty on the Functioning of the European Union TFEU 294-p7-ac Treaty on the Functioning of the European Union TFEU 192-p1",
       "Mandatory consultation of other institutions": {
         "text": "European Economic and Social Committee European Committee of the Regions",
         "links": [
@@ -240435,7 +240435,7 @@
     ]
   },
   {
-    "content_hash": "530ee6a2af18453ffa82dc767e58fd01",
+    "content_hash": "33824346a5ab32273eef5c7376ca56a3",
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0400(COD)",
     "reference": "2025/0400(COD)",
     "title": "Acceleration of permit-granting procedures",
@@ -240458,7 +240458,7 @@
           "/oeil/en/procedure-file?reference=2021/0425(COD)"
         ]
       },
-      "Legal basis": "Treaty on the Functioning of the European Union TFEU 192-p1 Treaty on the Functioning of the European Union TFEU 194-p2 Treaty on the Functioning of the European Union TFEU 294-p7-ac",
+      "Legal basis": "Treaty on the Functioning of the European Union TFEU 294-p7-ac Treaty on the Functioning of the European Union TFEU 192-p1 Treaty on the Functioning of the European Union TFEU 194-p2",
       "Other legal basis": "Rules of Procedure EP 165",
       "Mandatory consultation of other institutions": {
         "text": "European Economic and Social Committee European Committee of the Regions",
@@ -240649,6 +240649,17 @@
             "Summary_links": [
               "/oeil/en/document-summary?id=1907947"
             ]
+          }
+        ]
+      },
+      {
+        "institution": "Council of the EU",
+        "rows": [
+          {
+            "Document type": "Coreper letter confirming interinstitutional agreement",
+            "Reference": "GEDA/A/(2026)007219",
+            "Date": "09/12/2026",
+            "Summary": ""
           }
         ]
       },
@@ -259897,7 +259908,7 @@
     ]
   },
   {
-    "content_hash": "5ebe05706c40a657393aed298e75be19",
+    "content_hash": "0a94955f7f7de7a744468a2869e0fcba",
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0272(COD)",
     "reference": "2026/0272(COD)",
     "title": "Revision of the European Labour Authority\u2019s mandate",
@@ -259922,7 +259933,7 @@
           "/oeil/en/procedure-file?reference=2018/0064(COD)"
         ]
       },
-      "Legal basis": "Rules of Procedure EP 58 Treaty on the Functioning of the European Union TFEU 048 Treaty on the Functioning of the European Union TFEU 294-p7-ac Treaty on the Functioning of the European Union TFEU 046",
+      "Legal basis": "Rules of Procedure EP 58 Treaty on the Functioning of the European Union TFEU 046 Treaty on the Functioning of the European Union TFEU 294-p7-ac Treaty on the Functioning of the European Union TFEU 048",
       "Mandatory consultation of other institutions": {
         "text": "European Economic and Social Committee",
         "links": [
