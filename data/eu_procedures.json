@@ -6939,7 +6939,7 @@
     ]
   },
   {
-    "content_hash": "b11e2fed2fdfa030b33b982d0f48eebe",
+    "content_hash": "ca38b1507c4867d60d8642fc6242bc95",
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2018/0231(COD)",
     "reference": "2018/0231(COD)",
     "title": "Programme for single market, competitiveness of enterprises, including small and medium-sized enterprises, and European statistics 2021\u20132027",
@@ -6966,7 +6966,7 @@
           "/oeil/en/procedure-file?reference=2016/0182(COD)"
         ]
       },
-      "Legal basis": "Treaty on the Functioning of the European Union TFEU 114 Treaty on the Functioning of the European Union TFEU 338-p1 Treaty on the Functioning of the European Union TFEU 168-p4 Treaty on the Functioning of the European Union TFEU 043-p2 Treaty on the Functioning of the European Union TFEU 173-p3",
+      "Legal basis": "Treaty on the Functioning of the European Union TFEU 173-p3 Treaty on the Functioning of the European Union TFEU 043-p2 Treaty on the Functioning of the European Union TFEU 114 Treaty on the Functioning of the European Union TFEU 338-p1 Treaty on the Functioning of the European Union TFEU 168-p4",
       "Mandatory consultation of other institutions": {
         "text": "European Economic and Social Committee European Committee of the Regions",
         "links": [
@@ -28824,7 +28824,7 @@
     ]
   },
   {
-    "content_hash": "8c7a2909ee5cc434c5441e3a16069597",
+    "content_hash": "31bbdc53dd716c313a74732623a708b7",
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2019/0254(COD)",
     "reference": "2019/0254(COD)",
     "title": "Transitional provisions for the support by the European Agricultural Fund for Rural Development (EAFRD) and by the European Agricultural Guarantee Fund (EAGF) in the year 2021",
@@ -28919,133 +28919,8 @@
         "rows": []
       }
     ],
-    "timeline": [
-      {
-        "Date": "31/10/2019",
-        "Event": "Legislative proposal published",
-        "Reference": "COM(2019)0581",
-        "Reference_links": [
-          "http://www.europarl.europa.eu/RegData/docs_autres_institutions/commission_europeenne/com/2019/0581/COM_COM(2019)0581_EN.pdf",
-          "https://eur-lex.europa.eu/smartapi/cgi/sga_doc?smartapi!celexplus!prod!DocNumber&lg=EN&type_doc=COMfinal&an_doc=2019&nu_doc=0581"
-        ],
-        "Summary": "Summary",
-        "Summary_links": [
-          "/oeil/en/document-summary?id=1597424"
-        ]
-      },
-      {
-        "Date": "25/11/2019",
-        "Event": "Committee referral announced in Parliament, 1st reading",
-        "Reference": "",
-        "Summary": ""
-      },
-      {
-        "Date": "28/04/2020",
-        "Event": "Vote in committee, 1st reading",
-        "Reference": "",
-        "Summary": ""
-      },
-      {
-        "Date": "28/04/2020",
-        "Event": "Committee decision to open interinstitutional negotiations with report adopted in committee",
-        "Reference": "",
-        "Summary": ""
-      },
-      {
-        "Date": "11/05/2020",
-        "Event": "Committee report tabled for plenary, 1st reading",
-        "Reference": "A9-0101/2020",
-        "Reference_links": [
-          "https://www.europarl.europa.eu/doceo/document/A-9-2020-0101_EN.html"
-        ],
-        "Summary": ""
-      },
-      {
-        "Date": "13/05/2020",
-        "Event": "Committee decision to enter into interinstitutional negotiations announced in plenary (Rule 72)",
-        "Reference": "",
-        "Summary": ""
-      },
-      {
-        "Date": "15/05/2020",
-        "Event": "Results of vote in Parliament",
-        "Reference": "",
-        "Reference_links": [
-          "https://www.europarl.europa.eu/doceo/document/PV-9-2020-05-15-VOT_EN.html?item=74"
-        ],
-        "Summary": ""
-      },
-      {
-        "Date": "15/05/2020",
-        "Event": "Committee decision to enter into interinstitutional negotiations confirmed by plenary (Rule 72 - vote)",
-        "Reference": "",
-        "Summary": ""
-      },
-      {
-        "Date": "01/12/2020",
-        "Event": "Approval in committee of the text agreed at 1st reading interinstitutional negotiations",
-        "Reference": "PE661.866",
-        "Reference_links": [
-          "http://www.europarl.europa.eu/RegData/commissions/agri/inag/2020/12-11/AGRI_AG(2020)661866_EN.pdf"
-        ],
-        "Summary": ""
-      },
-      {
-        "Date": "15/12/2020",
-        "Event": "Results of vote in Parliament",
-        "Reference": "",
-        "Reference_links": [
-          "https://www.europarl.europa.eu/doceo/document/PV-9-2020-12-15-VOT_EN.html?item=11"
-        ],
-        "Summary": ""
-      },
-      {
-        "Date": "15/12/2020",
-        "Event": "Debate in Parliament",
-        "Reference": "",
-        "Reference_links": [
-          "https://www.europarl.europa.eu/doceo/document/CRE-9-2020-12-15-TOC_EN.html"
-        ],
-        "Summary": ""
-      },
-      {
-        "Date": "16/12/2020",
-        "Event": "Decision by Parliament, 1st reading",
-        "Reference": "T9-0354/2020",
-        "Reference_links": [
-          "https://www.europarl.europa.eu/doceo/document/TA-9-2020-0354_EN.html"
-        ],
-        "Summary": "Summary",
-        "Summary_links": [
-          "/oeil/en/document-summary?id=1644969"
-        ]
-      },
-      {
-        "Date": "23/12/2020",
-        "Event": "Act adopted by Council after Parliament's 1st reading",
-        "Reference": "",
-        "Summary": ""
-      },
-      {
-        "Date": "23/12/2020",
-        "Event": "Final act signed",
-        "Reference": "",
-        "Summary": ""
-      },
-      {
-        "Date": "23/12/2020",
-        "Event": "End of procedure in Parliament",
-        "Reference": "",
-        "Summary": ""
-      },
-      {
-        "Date": "28/12/2020",
-        "Event": "Final act published in Official Journal",
-        "Reference": "",
-        "Summary": ""
-      }
-    ],
-    "last_action": "28/12/2020 - Final act published in Official Journal",
+    "timeline": [],
+    "last_action": "",
     "documents": [
       {
         "institution": "European Parliament",
@@ -29224,7 +29099,7 @@
     ],
     "additional_information": [
       {
-        "Source": "EP Research Service",
+        "Source": "European Parliament",
         "Document": "Briefing",
         "Document_links": [
           "https://www.europarl.europa.eu/thinktank/en/document/EPRS_BRI(2020)649383"
@@ -37673,477 +37548,18 @@
     ]
   },
   {
-    "content_hash": "80769e5f2b314a9dd44441f95c10d4d2",
+    "content_hash": "99914b932bd37a50b983c5e7c90ae93b",
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2020/0102(COD)",
     "reference": "2020/0102(COD)",
-    "title": "Programme for the Union's action in the field of health for the period 2021-2027 (\u201cEU4Health Programme\u201d)",
-    "status": "Procedure completed",
-    "subjects": [
-      "4.15.15 Health and safety at work, occupational medicine",
-      "4.20 Public health",
-      "4.20.01 Medicine, diseases",
-      "4.20.02 Medical research",
-      "4.20.05 Health legislation and policy",
-      "4.20.06 Health services, medical institutions"
-    ],
-    "technical_information": {
-      "Procedure reference": "2020/0102(COD)",
-      "Procedure type": "COD - Ordinary legislative procedure (ex-codecision procedure)",
-      "Procedure subtype": "Legislation",
-      "Legislative instrument": "Regulation",
-      "Amendments and repeals": {
-        "text": "Repealing Regulation 2014/282 2011/0339(COD)",
-        "links": [
-          "/oeil/en/procedure-file?reference=2011/0339(COD)"
-        ]
-      },
-      "Legal basis": "Treaty on the Functioning of the European Union TFEU 168-p5",
-      "Other legal basis": "Rules of Procedure EP 165",
-      "Mandatory consultation of other institutions": {
-        "text": "European Economic and Social Committee European Committee of the Regions",
-        "links": [
-          "http://www.eesc.europa.eu/",
-          "http://www.cor.europa.eu/"
-        ]
-      },
-      "Stage reached in procedure": "Procedure completed",
-      "Committee dossier": "ENVI/9/03163"
-    },
-    "key_players": [
-      {
-        "institution": "European Parliament",
-        "rows": [
-          {
-            "Committee responsible": "ENVI Environment, Public Health and Food Safety",
-            "Committee responsible_links": [
-              "http://www.europarl.europa.eu/committees/EN/envi/home.html"
-            ],
-            "Rapporteur": "BU\u015eOI Cristian-Silviu (EPP)",
-            "Rapporteur_links": [
-              "https://www.europarl.europa.eu/meps/en/38420"
-            ],
-            "Appointed": "02/06/2020"
-          },
-          {
-            "Committee responsible": "",
-            "Rapporteur": "Shadow rapporteur CERDAS Sara (S&D) TRILLET-LENOIR V\u00e9ronique (Renew) RIVASI Mich\u00e8le (Greens/EFA) KOPCI\u0143SKA Joanna (ECR) REGIMENTI Luisa (ID) KONE\u010cN\u00c1 Kate\u0159ina (GUE/NGL)",
-            "Rapporteur_links": [
-              "https://www.europarl.europa.eu/meps/en/197641",
-              "https://www.europarl.europa.eu/meps/en/197593",
-              "https://www.europarl.europa.eu/meps/en/96743",
-              "https://www.europarl.europa.eu/meps/en/197530",
-              "https://www.europarl.europa.eu/meps/en/197790",
-              "https://www.europarl.europa.eu/meps/en/23699"
-            ],
-            "Appointed": ""
-          }
-        ]
-      },
-      {
-        "institution": "Council of the European Union",
-        "rows": []
-      },
-      {
-        "institution": "European Commission",
-        "rows": [
-          {
-            "Commission DG": "Health and Food Safety",
-            "Commission DG_links": [
-              "https://commission.europa.eu/about/departments-and-executive-agencies/health-and-food-safety_en"
-            ],
-            "Commissioner": "KYRIAKIDES Stella"
-          }
-        ]
-      },
-      {
-        "institution": "European Economic and Social Committee",
-        "rows": []
-      },
-      {
-        "institution": "European Committee of the Regions",
-        "rows": []
-      }
-    ],
-    "timeline": [
-      {
-        "Date": "28/05/2020",
-        "Event": "Legislative proposal published",
-        "Reference": "COM(2020)0405",
-        "Reference_links": [
-          "http://www.europarl.europa.eu/RegData/docs_autres_institutions/commission_europeenne/com/2020/0405/COM_COM(2020)0405_EN.pdf",
-          "https://eur-lex.europa.eu/smartapi/cgi/sga_doc?smartapi!celexplus!prod!DocNumber&lg=EN&type_doc=COMfinal&an_doc=2020&nu_doc=0405"
-        ],
-        "Summary": "Summary",
-        "Summary_links": [
-          "/oeil/en/document-summary?id=1619211"
-        ]
-      },
-      {
-        "Date": "17/06/2020",
-        "Event": "Committee referral announced in Parliament, 1st reading",
-        "Reference": "",
-        "Summary": ""
-      },
-      {
-        "Date": "14/10/2020",
-        "Event": "Vote in committee, 1st reading",
-        "Reference": "",
-        "Summary": ""
-      },
-      {
-        "Date": "20/10/2020",
-        "Event": "Committee report tabled for plenary, 1st reading",
-        "Reference": "A9-0196/2020",
-        "Reference_links": [
-          "https://www.europarl.europa.eu/doceo/document/A-9-2020-0196_EN.html"
-        ],
-        "Summary": "Summary",
-        "Summary_links": [
-          "/oeil/en/document-summary?id=1636099"
-        ]
-      },
-      {
-        "Date": "12/11/2020",
-        "Event": "Debate in Parliament",
-        "Reference": "",
-        "Reference_links": [
-          "https://www.europarl.europa.eu/doceo/document/CRE-9-2020-11-12-TOC_EN.html"
-        ],
-        "Summary": ""
-      },
-      {
-        "Date": "13/11/2020",
-        "Event": "Decision by Parliament, 1st reading",
-        "Reference": "T9-0304/2020",
-        "Reference_links": [
-          "https://www.europarl.europa.eu/doceo/document/TA-9-2020-0304_EN.html"
-        ],
-        "Summary": "Summary",
-        "Summary_links": [
-          "/oeil/en/document-summary?id=1639711"
-        ]
-      },
-      {
-        "Date": "13/11/2020",
-        "Event": "Matter referred back to the committee responsible for interinstitutional negotiations",
-        "Reference": "",
-        "Summary": ""
-      },
-      {
-        "Date": "14/01/2021",
-        "Event": "Approval in committee of the text agreed at 1st reading interinstitutional negotiations",
-        "Reference": "PE689.581 GEDA/A/(2021)001000",
-        "Reference_links": [
-          "http://www.europarl.europa.eu/RegData/commissions/envi/inag/2020/12-18/ENVI_AG(2020)689581_EN.pdf",
-          "http://www.europarl.europa.eu/RegData/commissions/envi/lcag/2021/12-18/ENVI_LA(2021)001000_EN.pdf"
-        ],
-        "Summary": ""
-      },
-      {
-        "Date": "09/03/2021",
-        "Event": "Decision by Parliament, 1st reading",
-        "Reference": "T9-0069/2021",
-        "Reference_links": [
-          "https://www.europarl.europa.eu/doceo/document/TA-9-2021-0069_EN.html"
-        ],
-        "Summary": "Summary",
-        "Summary_links": [
-          "/oeil/en/document-summary?id=1654457"
-        ]
-      },
-      {
-        "Date": "09/03/2021",
-        "Event": "Results of vote in Parliament",
-        "Reference": "",
-        "Reference_links": [
-          "https://www.europarl.europa.eu/doceo/document/PV-9-2021-03-09-VOT_EN.html?item=7"
-        ],
-        "Summary": ""
-      },
-      {
-        "Date": "09/03/2021",
-        "Event": "Debate in Parliament",
-        "Reference": "",
-        "Reference_links": [
-          "https://www.europarl.europa.eu/doceo/document/CRE-9-2020-03-09-TOC_EN.html"
-        ],
-        "Summary": ""
-      },
-      {
-        "Date": "18/03/2021",
-        "Event": "Act adopted by Council after Parliament's 1st reading",
-        "Reference": "",
-        "Summary": ""
-      },
-      {
-        "Date": "24/03/2021",
-        "Event": "Final act signed",
-        "Reference": "",
-        "Summary": ""
-      },
-      {
-        "Date": "25/03/2021",
-        "Event": "End of procedure in Parliament",
-        "Reference": "",
-        "Summary": ""
-      },
-      {
-        "Date": "26/03/2021",
-        "Event": "Final act published in Official Journal",
-        "Reference": "",
-        "Summary": ""
-      }
-    ],
-    "last_action": "26/03/2021 - Final act published in Official Journal",
-    "documents": [
-      {
-        "institution": "European Parliament",
-        "rows": [
-          {
-            "Document type": "Committee draft report",
-            "Committee": "",
-            "Reference": "PE653.803",
-            "Reference_links": [
-              "https://www.europarl.europa.eu/doceo/document/ENVI-PR-653803_EN.html"
-            ],
-            "Date": "17/06/2020",
-            "Summary": ""
-          },
-          {
-            "Document type": "Amendments tabled in committee",
-            "Committee": "",
-            "Reference": "PE653.822",
-            "Reference_links": [
-              "https://www.europarl.europa.eu/doceo/document/ENVI-AM-653822_EN.html"
-            ],
-            "Date": "16/07/2020",
-            "Summary": ""
-          },
-          {
-            "Document type": "Amendments tabled in committee",
-            "Committee": "",
-            "Reference": "PE655.706",
-            "Reference_links": [
-              "https://www.europarl.europa.eu/doceo/document/ENVI-AM-655706_EN.html"
-            ],
-            "Date": "16/07/2020",
-            "Summary": ""
-          },
-          {
-            "Document type": "Committee opinion",
-            "Committee": "BUDG",
-            "Reference": "PE653.947",
-            "Reference_links": [
-              "https://www.europarl.europa.eu/doceo/document/BUDG-AD-653947_EN.html"
-            ],
-            "Date": "01/09/2020",
-            "Summary": ""
-          },
-          {
-            "Document type": "Committee opinion",
-            "Committee": "FEMM",
-            "Reference": "PE657.308",
-            "Reference_links": [
-              "https://www.europarl.europa.eu/doceo/document/FEMM-AD-657308_EN.html"
-            ],
-            "Date": "14/09/2020",
-            "Summary": ""
-          },
-          {
-            "Document type": "Committee report tabled for plenary, 1st reading/single reading",
-            "Committee": "",
-            "Reference": "A9-0196/2020",
-            "Reference_links": [
-              "https://www.europarl.europa.eu/doceo/document/A-9-2020-0196_EN.html"
-            ],
-            "Date": "20/10/2020",
-            "Summary": "Summary",
-            "Summary_links": [
-              "/oeil/en/document-summary?id=1636099"
-            ]
-          },
-          {
-            "Document type": "Text adopted by Parliament, partial vote at 1st reading/single reading",
-            "Committee": "",
-            "Reference": "T9-0304/2020",
-            "Reference_links": [
-              "https://www.europarl.europa.eu/doceo/document/TA-9-2020-0304_EN.html"
-            ],
-            "Date": "13/11/2020",
-            "Summary": "Summary",
-            "Summary_links": [
-              "/oeil/en/document-summary?id=1639711"
-            ]
-          },
-          {
-            "Document type": "Text agreed during interinstitutional negotiations",
-            "Committee": "",
-            "Reference": "PE689.581",
-            "Reference_links": [
-              "http://www.europarl.europa.eu/RegData/commissions/envi/inag/2020/12-18/ENVI_AG(2020)689581_EN.pdf"
-            ],
-            "Date": "18/12/2020",
-            "Summary": ""
-          },
-          {
-            "Document type": "Text adopted by Parliament, 1st reading/single reading",
-            "Committee": "",
-            "Reference": "T9-0069/2021",
-            "Reference_links": [
-              "https://www.europarl.europa.eu/doceo/document/TA-9-2021-0069_EN.html"
-            ],
-            "Date": "09/03/2021",
-            "Summary": "Summary",
-            "Summary_links": [
-              "/oeil/en/document-summary?id=1654457"
-            ]
-          }
-        ]
-      },
-      {
-        "institution": "Council of the EU",
-        "rows": [
-          {
-            "Document type": "Coreper letter confirming interinstitutional agreement",
-            "Reference": "GEDA/A/(2021)001000",
-            "Reference_links": [
-              "http://www.europarl.europa.eu/RegData/commissions/envi/lcag/2021/12-18/ENVI_LA(2021)001000_EN.pdf"
-            ],
-            "Date": "18/12/2020",
-            "Summary": ""
-          },
-          {
-            "Document type": "Draft final act",
-            "Reference": "00069/2020/LEX",
-            "Reference_links": [
-              "https://www.consilium.europa.eu/EN/documents/public-register/public-register-search/?DocumentNumber=69%2F20&DocumentTypes=LEGISLATIVE+ACTS+AND+OTHER+INSTRUMENTS"
-            ],
-            "Date": "24/03/2021",
-            "Summary": ""
-          }
-        ]
-      },
-      {
-        "institution": "European Commission",
-        "rows": [
-          {
-            "Document type": "Legislative proposal",
-            "Reference": "COM(2020)0405",
-            "Reference_links": [
-              "http://www.europarl.europa.eu/RegData/docs_autres_institutions/commission_europeenne/com/2020/0405/COM_COM(2020)0405_EN.pdf",
-              "https://eur-lex.europa.eu/smartapi/cgi/sga_doc?smartapi!celexplus!prod!DocNumber&lg=EN&type_doc=COMfinal&an_doc=2020&nu_doc=0405"
-            ],
-            "Date": "28/05/2020",
-            "Summary": "Summary",
-            "Summary_links": [
-              "/oeil/en/document-summary?id=1619211"
-            ]
-          },
-          {
-            "Document type": "Commission response to text adopted in plenary",
-            "Reference": "SP(2021)234",
-            "Reference_links": [
-              "https://data.europarl.europa.eu/distribution/doc/SP-2021-234-TA-9-2020-0304_en.docx"
-            ],
-            "Date": "03/05/2021",
-            "Summary": ""
-          },
-          {
-            "Document type": "Follow-up document",
-            "Reference": "SWD(2024)0223",
-            "Date": "13/09/2024",
-            "Summary": ""
-          },
-          {
-            "Document type": "Follow-up document",
-            "Reference": "COM(2025)0709",
-            "Reference_links": [
-              "https://www.europarl.europa.eu/RegData/docs_autres_institutions/commission_europeenne/com/2025/0709/COM_COM(2025)0709_EN.pdf",
-              "https://eur-lex.europa.eu/smartapi/cgi/sga_doc?smartapi!celexplus!prod!DocNumber&lg=EN&type_doc=COMfinal&an_doc=2025&nu_doc=0709"
-            ],
-            "Date": "25/11/2025",
-            "Summary": ""
-          },
-          {
-            "Document type": "Follow-up document",
-            "Reference": "SWD(2025)0369",
-            "Reference_links": [
-              "https://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=SWD:2025:0369:FIN:EN:PDF"
-            ],
-            "Date": "25/11/2025",
-            "Summary": ""
-          }
-        ]
-      },
-      {
-        "institution": "National parliaments",
-        "rows": [
-          {
-            "Document type": "Contribution",
-            "Parliament/Chamber": "ES_PARLIAMENT",
-            "Reference": "COM(2020)0405",
-            "Reference_links": [
-              "https://connectfolx.europarl.europa.eu/connefof/app/exp/COM(2020)0405"
-            ],
-            "Date": "03/07/2020",
-            "Summary": ""
-          },
-          {
-            "Document type": "Contribution",
-            "Parliament/Chamber": "PT_PARLIAMENT",
-            "Reference": "COM(2020)0405",
-            "Reference_links": [
-              "https://connectfolx.europarl.europa.eu/connefof/app/exp/COM(2020)0405"
-            ],
-            "Date": "29/07/2020",
-            "Summary": ""
-          }
-        ]
-      },
-      {
-        "institution": "Other institutions and bodies",
-        "rows": [
-          {
-            "Institution/body": "EESC",
-            "Document type": "Economic and Social Committee: opinion, report",
-            "Reference": "CES2821/2020",
-            "Reference_links": [
-              "https://dmsearch.eesc.europa.eu/search/public?k=(documenttype:AC)(documentnumber:2821)(documentyear:2020)(documentlanguage:EN)"
-            ],
-            "Date": "18/09/2020",
-            "Summary": ""
-          },
-          {
-            "Institution/body": "CofR",
-            "Document type": "Committee of the Regions: opinion",
-            "Reference": "CDR2917/2020",
-            "Reference_links": [
-              "https://dmsearch.cor.europa.eu/search/public?k=(documenttype:AC)(documentnumber:2917)(documentyear:2020)(documentlanguage:EN)"
-            ],
-            "Date": "14/10/2020",
-            "Summary": ""
-          }
-        ]
-      }
-    ],
-    "additional_information": [
-      {
-        "Source": "EP Research Service",
-        "Document": "Briefing",
-        "Document_links": [
-          "https://www.europarl.europa.eu/thinktank/en/document/EPRS_BRI(2020)659258"
-        ],
-        "Date": "01/10/2020"
-      },
-      {
-        "Source": "European Commission",
-        "Document": "EUR-Lex",
-        "Document_links": [
-          "https://eur-lex.europa.eu/search.html?LP_INTER_CODE_NUM=0102*&SUBDOM_INIT=LEGAL_PROCEDURE&DTS_SUBDOM=LEGAL_PROCEDURE&DTS_DOM=EU_LAW&lang=en&locale=en&type=advanced&LP_INTER_CODE_YEAR=2020"
-        ],
-        "Date": ""
-      }
-    ]
+    "title": "",
+    "status": "",
+    "subjects": [],
+    "technical_information": {},
+    "key_players": [],
+    "timeline": [],
+    "last_action": "",
+    "documents": [],
+    "additional_information": []
   },
   {
     "content_hash": "10e6b9abf2ed886cf767bde4ef9517e8",
@@ -215182,7 +214598,7 @@
     ]
   },
   {
-    "content_hash": "9cf07c9db1af485cc6f420e96f2f6163",
+    "content_hash": "42618af84dec1eba4b26f4ddb0f87bc3",
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0130(COD)",
     "reference": "2025/0130(COD)",
     "title": "Amending certain Regulations as regards the extension of certain mitigating measures available for small and medium sized enterprises to small mid-cap enterprises and further simplification measures (Omnibus IV)",
@@ -215207,7 +214623,7 @@
           "/oeil/en/procedure-file?reference=2022/0099(COD)"
         ]
       },
-      "Legal basis": "Rules of Procedure EP 59 Treaty on the Functioning of the European Union TFEU 192-p1 Treaty on the Functioning of the European Union TFEU 016-p2 Treaty on the Functioning of the European Union TFEU 207-p2 Treaty on the Functioning of the European Union TFEU 114",
+      "Legal basis": "Rules of Procedure EP 59 Treaty on the Functioning of the European Union TFEU 114 Treaty on the Functioning of the European Union TFEU 192-p1 Treaty on the Functioning of the European Union TFEU 207-p2 Treaty on the Functioning of the European Union TFEU 016-p2",
       "Mandatory consultation of other institutions": {
         "text": "European Economic and Social Committee European Committee of the Regions",
         "links": [
@@ -238835,7 +238251,7 @@
     ]
   },
   {
-    "content_hash": "2e891a3ed0d497ec8083ad776eefcee1",
+    "content_hash": "d1f78ac5f176039bd62e6665deca1d19",
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0419(COD)",
     "reference": "2025/0419(COD)",
     "title": "Carbon Border Adjustment Mechanism: extension of its scope to downstream goods and anti-circumvention measures",
@@ -238858,7 +238274,7 @@
           "/oeil/en/procedure-file?reference=2021/0214(COD)"
         ]
       },
-      "Legal basis": "Rules of Procedure EP 58 Treaty on the Functioning of the European Union TFEU 192-p1 Treaty on the Functioning of the European Union TFEU 294-p7-ac",
+      "Legal basis": "Rules of Procedure EP 58 Treaty on the Functioning of the European Union TFEU 294-p7-ac Treaty on the Functioning of the European Union TFEU 192-p1",
       "Mandatory consultation of other institutions": {
         "text": "European Economic and Social Committee European Committee of the Regions",
         "links": [
@@ -242411,7 +241827,7 @@
     ]
   },
   {
-    "content_hash": "c72756c3a2983852f78ec82ef2faaedd",
+    "content_hash": "69b6ae3844d16de2cb1af8e6f704be1d",
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0540(COD)",
     "reference": "2025/0540(COD)",
     "title": "Union support for asylum, migration and integration 2028\u20132034",
@@ -242426,7 +241842,7 @@
       "Procedure type": "COD - Ordinary legislative procedure (ex-codecision procedure)",
       "Procedure subtype": "Legislation",
       "Legislative instrument": "Regulation",
-      "Legal basis": "Rules of Procedure EP 58 Treaty on the Functioning of the European Union TFEU 078-p2 Treaty on the Functioning of the European Union TFEU 079-p4 Treaty on the Functioning of the European Union TFEU 079-p2",
+      "Legal basis": "Rules of Procedure EP 58 Treaty on the Functioning of the European Union TFEU 079-p2 Treaty on the Functioning of the European Union TFEU 078-p2 Treaty on the Functioning of the European Union TFEU 079-p4",
       "Stage reached in procedure": "Awaiting Parliament's position in 1st reading",
       "Committee dossier": "LIBE/10/03652"
     },
@@ -242982,7 +242398,7 @@
     ]
   },
   {
-    "content_hash": "6f9d7d236c372d708dd38c10e4fdd52f",
+    "content_hash": "62d8884f8b5c59d9aed90a6171ece319",
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0542(COD)",
     "reference": "2025/0542(COD)",
     "title": "Union support for internal security 2028\u20132034",
@@ -242996,7 +242412,7 @@
       "Procedure type": "COD - Ordinary legislative procedure (ex-codecision procedure)",
       "Procedure subtype": "Legislation",
       "Legislative instrument": "Regulation",
-      "Legal basis": "Rules of Procedure EP 58 Treaty on the Functioning of the European Union TFEU 082-p1 Treaty on the Functioning of the European Union TFEU 084 Treaty on the Functioning of the European Union TFEU 087-p2",
+      "Legal basis": "Rules of Procedure EP 58 Treaty on the Functioning of the European Union TFEU 084 Treaty on the Functioning of the European Union TFEU 087-p2 Treaty on the Functioning of the European Union TFEU 082-p1",
       "Stage reached in procedure": "Awaiting Parliament's position in 1st reading",
       "Committee dossier": "LIBE/10/03656"
     },
@@ -252987,7 +252403,7 @@
     ]
   },
   {
-    "content_hash": "6201b9e73d261c727d80f70997d39a31",
+    "content_hash": "e9e1d31ccefa942a2417df8474fced11",
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0165(COD)",
     "reference": "2026/0165(COD)",
     "title": "New Europol Regulation",
@@ -253008,7 +252424,7 @@
           "/oeil/en/procedure-file?reference=2021/0410(COD)"
         ]
       },
-      "Legal basis": "Rules of Procedure EP 58 Treaty on the Functioning of the European Union TFEU 088-p2-a1 Treaty on the Functioning of the European Union TFEU 087-p2",
+      "Legal basis": "Rules of Procedure EP 58 Treaty on the Functioning of the European Union TFEU 087-p2 Treaty on the Functioning of the European Union TFEU 088-p2-a1",
       "Stage reached in procedure": "Awaiting committee decision",
       "Committee dossier": "LIBE/10/06037"
     },
@@ -261685,7 +261101,7 @@
     ]
   },
   {
-    "content_hash": "ccf91fb2a04ddf3178fa0bbfb0b7b22c",
+    "content_hash": "22afa8e8147b43a3f42b756f22d77b75",
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0400(COD)",
     "reference": "2026/0400(COD)",
     "title": "Quality Jobs Act",
@@ -261699,7 +261115,7 @@
       "Procedure type": "COD - Ordinary legislative procedure (ex-codecision procedure)",
       "Procedure subtype": "Legislation",
       "Legislative instrument": "Directive",
-      "Legal basis": "Treaty on the Functioning of the European Union TFEU 153-p1 Treaty on the Functioning of the European Union TFEU 153-p2",
+      "Legal basis": "Treaty on the Functioning of the European Union TFEU 153-p2 Treaty on the Functioning of the European Union TFEU 153-p1",
       "Mandatory consultation of other institutions": {
         "text": "European Economic and Social Committee European Committee of the Regions",
         "links": [
